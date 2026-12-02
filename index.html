@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>archive</title>
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg: #fbfbfa;
+    --surface: #ffffff;
+    --ink: #16181d;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #0a5cff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg: #0e1116;
+      --surface: #161b22;
+      --ink: #e8ebf0;
+      --muted: #9aa3b2;
+      --line: #262c35;
+      --accent: #6ea0ff;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:clamp(24px,6vw,64px);
+    background:var(--bg);
+    color:var(--ink);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+    word-break:keep-all;
+  }
+  main{width:100%;max-width:680px}
+  header{margin-bottom:28px}
+  h1{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+  .sub{margin:0;color:var(--muted);font-size:15px}
+  .card{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:22px 24px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    text-decoration:none;
+    color:inherit;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-1px)}
+  .card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .card .body{flex:1;min-width:0}
+  .card .title{font-weight:700;font-size:17px;margin:0 0 4px}
+  .card .desc{margin:0;color:var(--muted);font-size:14px}
+  .card .arrow{color:var(--accent);font-size:20px;flex:none}
+  footer{margin-top:28px;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>archive</h1>
+    <p class="sub">개인 경력 아카이브 — 정리해 둔 문서를 모아 두는 곳입니다.</p>
+  </header>
+
+  <a class="card" href="./cases/architect-v1.html">
+    <span class="body">
+      <span class="title">아키텍트 역량별 사례 v1</span>
+      <span class="desc">해양기상 데이터 시스템의 다섯 경계에서 나온 판단 23건</span>
+    </span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+
+  <footer>검색 노출은 막혀 있습니다(noindex, robots.txt). 링크를 아는 사람은 열람할 수 있습니다.</footer>
+</main>
+</body>
+</html>

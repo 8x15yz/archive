@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>아키텍트 역량별 사례</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 면접·자소서 준비용 사례집 — 사실·수치·조건을 빽빽하게, 장식 없이
+   IDEA: 지하철 노선도 — 역량 하나가 노선 하나, 사례가 역
+   PICTURE: 2025.7~2026.11 다섯 노선 노선도 + 데이터가 지나는 다섯 경계 띠, 역·칩을 누르면 해당 사례로 이동
+   COLOUR and TYPE: 흰 바탕·검정 글자, 노선색 파랑/빨강/노랑/초록/보라 · Figtree 800 + Noto Sans KR
+   LAYOUT: 제목·핵심수치 → 노선도 → 경계 지도 → 필터·검색이 붙은 사례 23건(본문 + 조심할 점 사이드) → 수치 기준·확인/미확인·원본·쓰는 법 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#121418,#e8ebf0);--mute:light-dark(#596170,#9aa3b2);--rule:light-dark(#e2e5ea,#262c35);--soft:light-dark(#f4f6f8,#161b22);
+--k1:light-dark(#0a5cff,#4d88ff);--k2:light-dark(#e6261f,#ff5a52);--k3:#ffb400;--k4:light-dark(#00a05a,#21c07a);--k5:light-dark(#7b3fe4,#a47cf0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;margin:0 0 6px;font-weight:800}
+.who{color:var(--mute);margin:0 0 18px}.lead{max-width:70ch;font-size:17px;margin:0}
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:28px}
+.figs div{padding:14px 14px 4px 0;border-right:1px solid var(--rule)}.figs div+div{padding-left:14px}.figs div:last-child{border:0}
+.figs b{display:block;font-size:clamp(26px,3.2vw,38px);font-weight:800;line-height:1.1;white-space:nowrap}
+.figs span{font-size:14px;color:var(--mute);display:block;margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:22px;border-top:1px solid var(--rule)}
+.card{padding:14px 14px 6px 0;color:inherit;text-decoration:none}.card+.card{padding-left:14px;border-left:1px solid var(--rule)}
+.card b{display:block;font-size:15px;line-height:1.35}.card p{margin:4px 0 0;font-size:14px;color:var(--mute)}.card:hover b{text-decoration:underline}
+i{font-style:normal}.card i,.cl i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;background:var(--c)}
+.note{color:var(--mute);font-size:14px;margin:0 0 14px}
+.mapwrap{overflow-x:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fig{position:relative;min-width:1200px;height:520px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig a text{cursor:pointer}.fig a:focus-visible circle{stroke-width:6}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr) minmax(0,.9fr)) minmax(0,1fr);align-items:stretch;margin:6px 0 26px;overflow-x:auto}
+.node{border:2px solid var(--ink);padding:10px 12px;font-size:13px;color:var(--mute);line-height:1.45}.node b{display:block;color:var(--ink);font-size:16px;font-weight:800;margin-bottom:2px}
+.edge{position:relative;display:flex;flex-direction:column;justify-content:center;padding:0 8px;font-size:13px;line-height:1.35}
+.edge::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px solid var(--ink)}
+.edge span{position:relative;background:var(--bg);align-self:center;text-align:center;padding:2px 6px;font-weight:800}.edge small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:start;font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{vertical-align:top;border-bottom:1px solid var(--rule);padding:10px 12px 10px 0}
+#bnd td:first-child{font-weight:800;white-space:nowrap;width:9%}#bnd td:nth-child(2){width:24%;color:var(--mute)}#bnd td:last-child{width:22%}
+a.cc{display:inline-block;font-size:13px;font-weight:800;color:var(--ink);text-decoration:none;border:1.5px solid var(--c);border-radius:12px;padding:0 8px;margin:0 4px 4px 0;font-variant-numeric:tabular-nums}
+a.cc:hover{background:var(--c);color:#fff}
+.ctl{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.sm{min-height:36px;font-size:13px}
+.chip:focus-visible,input:focus-visible,.mnav a:focus-visible,.copy:focus-visible{outline:3px solid var(--k1);outline-offset:2px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline-end:7px;vertical-align:-1px}
+input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--soft);color:var(--ink);flex:1 1 220px}
+.mnav{display:flex;gap:2px;overflow-x:auto;margin-top:8px}.mnav a{flex:none;color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 8px;border-radius:6px;border-bottom:3px solid var(--c,transparent);font-variant-numeric:tabular-nums}
+.mnav a:hover{background:var(--soft)}.mnav a.off{opacity:.25}.mnav a.ex{color:var(--mute);border:0}
+#cnt{font-size:14px;color:var(--mute);margin-inline-start:auto}
+.case{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,300px);gap:24px;padding:30px 0;border-bottom:1px solid var(--rule)}
+.cl h3{margin:0;font-size:40px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}.cl small{display:block;font-size:13px;color:var(--mute);margin-top:10px;line-height:1.5}
+.cm .hd{font-size:21px;font-weight:800;line-height:1.3;margin:0 0 10px;text-wrap:balance}
+.cm .lab{font-size:12px;font-weight:800;color:var(--mute);margin:18px 0 4px;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.cm .p-sum .lab{margin-top:0}
+blockquote{margin:0;border-inline-start:4px solid var(--c);padding:2px 0 2px 16px;font-size:16px}blockquote p{margin:0}
+.copy{font:inherit;font-size:12px;font-weight:600;min-height:28px;padding:0 10px;border:1px solid var(--rule);border-radius:14px;background:var(--bg);color:var(--mute);cursor:pointer}
+.cm p{margin:0 0 8px;font-size:15.5px;max-width:74ch}
+ul,ol{margin:0;padding:0;list-style:none}
+.cm li{padding:3px 0 3px 19px;position:relative;font-size:15px;max-width:76ch}
+.cm li::before{content:"";position:absolute;left:4px;top:.75em;width:6px;height:6px;border-radius:50%;background:var(--c)}
+.cm li li::before{width:8px;height:2px;border-radius:0;background:var(--mute);top:.85em;left:3px}
+.cm li ul{margin-top:2px}
+.cm table{margin:6px 0 10px;font-size:14px}
+code{font-size:.9em;background:var(--soft);padding:0 3px;border-radius:3px;overflow-wrap:anywhere}
+a.cx{color:inherit;font-weight:800;text-decoration-color:var(--mute);text-underline-offset:2px}
+aside{background:var(--soft);padding:14px 16px;border-radius:6px;align-self:start;position:sticky;top:150px}
+aside>p{margin:14px 0 6px;font-size:13px;font-weight:800;color:var(--mute)}aside>p:first-child{margin-top:0}
+aside li{font-size:14px;padding:3px 0 3px 16px;position:relative}aside li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--c)}
+aside .qq{font-size:15px;font-weight:800}aside .sr{font-size:13px;color:var(--mute)}
+mark{background:light-dark(#ffe08a,#6b5300);color:inherit;border-radius:2px}
+.empty{padding:40px 0;color:var(--mute)}
+.v-cv .p-sit,.v-cv .p-dec,.v-cv .p-fact{display:none}
+.v-iv .p-sum,.v-iv .p-sit{display:none}.v-iv .cm .p-dec .lab{margin-top:0}
+.xsec{padding:34px 0 10px;border-top:2px solid var(--ink);margin-top:30px}
+.xsec h3,.xsec strong{font-weight:800}.xsec p{max-width:76ch;font-size:15.5px}
+.xsec li{padding:4px 0 4px 18px;position:relative;font-size:15px}.xsec li::before{content:"";position:absolute;left:3px;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+#xc li::before{background:var(--k2)}
+.xsec table{margin:8px 0 18px}
+.xsec blockquote{--c:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.two>div>h2{font-size:22px}
+.hide{display:none!important}
+html{scroll-padding-top:160px}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr);gap:14px}.cl h3{font-size:32px}aside{position:static}.figs,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card+.card{border-left:0;padding-left:0}.figs div{border-right:0;border-bottom:1px solid var(--rule)}.figs div+div{padding-left:0}.ctl{position:static}html{scroll-padding-top:12px}.two{grid-template-columns:minmax(0,1fr)}
+.strip{grid-template-columns:minmax(0,1fr)}.edge{min-height:64px;padding:6px 0}.edge::before{left:24px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--ink)}.edge span{align-self:flex-start;margin-left:40px;text-align:start}}
+@media(max-width:600px){table{font-size:13px}.cards{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:minmax(0,1fr)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.case{animation:f .3s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>아키텍트 역량별 사례 — 해양기상 데이터 시스템의 다섯 경계에서 나온 판단 23건</h1>
+<p class="who">김현주 주임 · 2025년 7월 ~ 2026년 11월 · (1) 연대기, (2) 구조·판단, (3) 서술형 이력, 기상api, 개발팀과 논의, blue-x 설계이력, VC 오류 테스트 결과 (1) 종합</p>
+<p class="lead">새 사실·수치 없이 기존 기록만 다섯 역량 기준으로 다시 묶음. 사례마다 한 문단 요약 → 상황 → 판단 → 확인된 것 → 조심할 점 → 원본 순서임. 자소서에는 요약과 조심할 점을, 면접에는 판단과 확인된 것을 씀. 원본에 근거가 없는 해석은 "(해석)"으로 표시함.</p>
+<div class="figs">
+<div><b>23건</b><span>다섯 역량에 묶은 사례, 2025.7~2026.11</span></div>
+<div><b>1.839초</b><span>VC 검증 시간, 4.410초에서 (같은 자격증명 로컬 비교시험)</span></div>
+<div><b>약 57%</b><span>NOAA 수집 파일 수 감소 (사전 추정치), 기존 자료 약 596GB 정리</span></div>
+<div><b>14분 26초</b><span>SRP 한 회차 수집·패키징 (원본 209개, ZIP 약 2.25GiB)</span></div>
+<div><b>0.170m</b><span>조위 RMSE, 1.007m에서 (당시 비교시험, 지점·기간 미기재)</span></div>
+</div>
+<div class="cards"><a class="card" href="#c-1A" style="--c:var(--k1)"><b><i></i>역량 1 · 경계·데이터 흐름 설계</b><p>무엇을 어디에 두고, 어디서 어떤 형식으로 넘길지 정하는 일이다. 사례 3건</p></a><a class="card" href="#c-2A" style="--c:var(--k2)"><b><i></i>역량 2 · 표준 재정의·신뢰 경계</b><p>주어진 문장을 그대로 구현하지 않고, 그 문장이 실제로 무슨 뜻인지 원문으로 확인하는 일이다. 사례 5건</p></a><a class="card" href="#c-3A" style="--c:var(--k3)"><b><i></i>역량 3 · 과한 기술 덜어내기</b><p>&#x27;뭘 쓸 수 있나&#x27;보다 &#x27;이 규모에서 실제로 버티는 게 뭔가&#x27;를 보는 판단이다. 사례 4건</p></a><a class="card" href="#c-4A" style="--c:var(--k4)"><b><i></i>역량 4 · 깨지 않는 통합</b><p>새 요구를 받으면서 이미 쓰고 있는 쪽을 깨뜨리지 않는 일이다. 사례 4건</p></a><a class="card" href="#c-5A" style="--c:var(--k5)"><b><i></i>역량 5 · 끝까지 추적해 구조로 막기</b><p>내가 만들지 않은 것에서 생긴 문제라도, 내 책임 범위 안에서는 끝까지 따라가고 같은 문제가 다시 나지 않게 구조를 바꾸는 일이다. 사례 7건</p></a></div>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="in">
+<h2>사례 노선도</h2>
+<p class="note">노선 하나가 역량 하나, 역은 사례임. 역 간격은 날짜 비례가 아니라 순서만 따름. 역을 누르면 해당 사례로 이동함.</p>
+</div>
+<div class="mapwrap"><div class="fig" id="mapbox"><svg id="map" role="img" aria-label="역량별 사례 노선도, 2025년 7월부터 2026년 11월까지"></svg></div></div>
+</section>
+
+<section class="band" style="padding-top:8px"><div class="in">
+<h2>시스템 경계 지도</h2>
+<p class="note">봐야 할 건 상자보다 상자 사이의 선임. 선마다 다루는 문제와 고장 나는 방식이 다르고, 이 과제의 장애와 결정은 거의 다 이 다섯 지점 중 하나에서 나옴.</p>
+<div class="strip" role="img" aria-label="원천에서 소비자까지 다섯 경계를 지나는 데이터 흐름">
+<div class="node"><b>원천</b>NOAA GFS · GFS-Wave / ECMWF IFS / GEBCO · EOT20(자체 계산)</div>
+<div class="edge"><span>① 수집<small>crontab + MongoDB 제어 문서</small></span></div>
+<div class="node"><b>로컬 임시</b>GRIB2 / NetCDF</div>
+<div class="edge"><span>② 변환<small>.NET CLI를 subprocess로</small></span></div>
+<div class="node"><b>저장</b>S3: 원본 + S-100 HDF5 타일 · MongoDB Atlas: 메타데이터</div>
+<div class="edge"><span>③ 제공<small>FastAPI Weather API</small></span></div>
+<div class="node"><b>Weather API</b><code>/api/griddata</code> · <code>/api/latest</code> · <code>/api/latest-forecast</code>(SRP 전용)</div>
+<div class="edge"><span>④ 표준 · ⑤ 신뢰<small>SECOM·MCP MSR · Blue-X</small></span></div>
+<div class="node"><b>소비자</b>GMT SRP(항로계산) · 블루맵 Web-ECDIS · 튀르키예 파트너 시스템</div>
+</div>
+<table class="stack" id="bnd"><thead><tr><th>경계</th><th>오가는 것</th><th>내가 정한 것</th><th>관련 사례</th></tr></thead><tbody><tr><td>① 수집</td><td>원천 예보 파일, 수집 상태·실패 기록</td><td>수집 스텝 간격, 중복 실행 방지, 실패 단계 기록, 백필 잠금</td><td><a class="cc" style="--c:var(--k1)" href="#c-1A">1-A</a><a class="cc" style="--c:var(--k3)" href="#c-3A">3-A</a><a class="cc" style="--c:var(--k3)" href="#c-3B">3-B</a><a class="cc" style="--c:var(--k5)" href="#c-5F">5-F</a></td></tr><tr><td>② 변환</td><td>GRIB2 원본 → S-100(HDF5) 타일</td><td>호출 방식(프로세스 분리), 타일 크기, 실패 시 롤백</td><td><a class="cc" style="--c:var(--k5)" href="#c-5A">5-A</a><a class="cc" style="--c:var(--k5)" href="#c-5B">5-B</a><a class="cc" style="--c:var(--k5)" href="#c-5C">5-C</a><a class="cc" style="--c:var(--k5)" href="#c-5D">5-D</a></td></tr><tr><td>③ 제공</td><td>타일·메타데이터 → 소비자</td><td>manifest 하나로 제공, 인스턴스 분리와 경로 라우팅, 하위 호환</td><td><a class="cc" style="--c:var(--k4)" href="#c-4A">4-A</a><a class="cc" style="--c:var(--k4)" href="#c-4B">4-B</a></td></tr><tr><td>④ 표준</td><td>REST ↔ SECOM·MCP</td><td>어댑터 위치, 명세가 바뀌어도 기존 호출 유지</td><td><a class="cc" style="--c:var(--k4)" href="#c-4C">4-C</a></td></tr><tr><td>⑤ 신뢰</td><td>자격증명(VC/VP) → 접근 권한</td><td>검증 범위, 세션·접속 키·계약 분리, 검증 형식 변화 대응</td><td><a class="cc" style="--c:var(--k2)" href="#c-2A">2-A</a><a class="cc" style="--c:var(--k2)" href="#c-2B">2-B</a><a class="cc" style="--c:var(--k2)" href="#c-2C">2-C</a><a class="cc" style="--c:var(--k2)" href="#c-2D">2-D</a><a class="cc" style="--c:var(--k2)" href="#c-2E">2-E</a><a class="cc" style="--c:var(--k4)" href="#c-4D">4-D</a></td></tr></tbody></table>
+</div></section>
+
+<div class="ctl" id="tl"><div class="in">
+<div class="row" id="chips"></div>
+<div class="row" style="margin-top:8px"><span class="note" style="margin:0">보기</span><span id="views" class="row"></span><input type="search" id="q" placeholder="검색: Blue-X, 422, flock, 10MB, 해석 …" aria-label="사례 검색"><span id="cnt"></span></div>
+<nav class="mnav" id="mnav" aria-label="사례 이동"><a href="#c-1A" data-k="1" style="--c:var(--k1)">1-A</a><a href="#c-1B" data-k="1" style="--c:var(--k1)">1-B</a><a href="#c-1C" data-k="1" style="--c:var(--k1)">1-C</a><a href="#c-2A" data-k="2" style="--c:var(--k2)">2-A</a><a href="#c-2B" data-k="2" style="--c:var(--k2)">2-B</a><a href="#c-2C" data-k="2" style="--c:var(--k2)">2-C</a><a href="#c-2D" data-k="2" style="--c:var(--k2)">2-D</a><a href="#c-2E" data-k="2" style="--c:var(--k2)">2-E</a><a href="#c-3A" data-k="3" style="--c:var(--k3)">3-A</a><a href="#c-3B" data-k="3" style="--c:var(--k3)">3-B</a><a href="#c-3C" data-k="3" style="--c:var(--k3)">3-C</a><a href="#c-3D" data-k="3" style="--c:var(--k3)">3-D</a><a href="#c-4A" data-k="4" style="--c:var(--k4)">4-A</a><a href="#c-4B" data-k="4" style="--c:var(--k4)">4-B</a><a href="#c-4C" data-k="4" style="--c:var(--k4)">4-C</a><a href="#c-4D" data-k="4" style="--c:var(--k4)">4-D</a><a href="#c-5A" data-k="5" style="--c:var(--k5)">5-A</a><a href="#c-5B" data-k="5" style="--c:var(--k5)">5-B</a><a href="#c-5C" data-k="5" style="--c:var(--k5)">5-C</a><a href="#c-5D" data-k="5" style="--c:var(--k5)">5-D</a><a href="#c-5E" data-k="5" style="--c:var(--k5)">5-E</a><a href="#c-5F" data-k="5" style="--c:var(--k5)">5-F</a><a href="#c-5G" data-k="5" style="--c:var(--k5)">5-G</a><a href="#xa" class="ex">수치 기준</a><a href="#xb" class="ex">확인·한계</a><a href="#xd" class="ex">원본</a><a href="#xe" class="ex">쓰는 법</a></nav>
+</div></div>
+
+<main class="band" style="padding-top:0"><div class="in" id="cases">
+<section class="case" id="c-1A" data-k="1" style="--c:var(--k1)">
+<div class="cl"><h3>1-A</h3><small><i></i>역량 1 · 경계·데이터 흐름 설계<br>2025년 여름</small></div>
+<div class="cm"><p class="hd">처음부터 그린 시스템 구조</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>해양기상 데이터를 원천 수집부터 파트너 제공까지 하나의 흐름으로 잇는 시스템 구조를 처음부터 설계했다. NOAA·ECMWF 원천 자료는 EC2의 수집 파이프라인이 받아 S3에 원본과 S-100 변환본으로 함께 저장하고, 검색에 필요한 메타데이터는 MongoDB에 따로 저장했다. 제공은 FastAPI REST API로 했다. 단계마다 프로세스와 저장소를 나눠 두어서, 수집이 멈춰도 조회는 계속되고 변환기가 바뀌어도 API는 고칠 필요가 없게 했다. 이 구조가 등록특허 제10-2972883호의 시스템 구성이 되었고, 지금 운영 중인 서비스도 여기서 출발했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>2025년 7월, 입사 후 첫 R&amp;D 과제를 인수인계 없이 맡았다. 파트너마다 원하는 게 달랐다. 지도에 격자를 그리는 쪽은 좌표와 값이 필요했고, 항로를 계산하는 쪽은 예보 회차 전체를 파일로 받아야 했고, 해사 표준을 쓰는 쪽은 S-100 타일을 원했다.</p>
+<p>그런데 무엇을 어디에 저장하고, 어디서 어떤 형식으로 넘길지는 아무것도 정해져 있지 않았다. 7월 16일 내부회의 자료에서 이기종 시스템 사이에 어떤 데이터를 어떤 형식과 REST API로 넘길지 정리했는데, 이게 이 구조의 시작이다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>전체를 다섯 단계로 나누고, 단계 사이는 파일과 REST로만 연결했다. 한 프로세스 안에서 함수로 이어 붙이면 빨리 만들 수는 있다. 하지만 그러면 수집이 멈출 때 제공도 같이 멈추고, 변환기를 바꾸면 API까지 고쳐야 한다. 대신 단계마다 상태와 실패 지점을 따로 관리해야 하는 부담이 생겼다. 나중에 수집 파이프라인에 <code>ingestion_runs</code>라는 실행 기록을 따로 만든 것도 이 때문이다.</li>
+<li>실데이터와 메타데이터를 다른 저장소에 두었다. 타일과 원본 파일은 S3에, 모델·변수·예보 회차·유효시각 같은 검색 조건은 MongoDB에 넣었다. 이렇게 하면 "최신 회차 목록" 같은 조회를 파일 목록을 뒤지지 않고 인덱스로 끝낼 수 있다. 반면 두 저장소의 상태가 어긋날 수 있어서, S3 업로드와 메타 등록 순서, 실패했을 때 되돌리는 규칙을 정해야 했다.</li>
+<li>파트너마다 전용 API를 따로 만드는 방법도 검토했다. 당장은 편하지만, 그러면 데이터를 만드는 로직이 소비자 수만큼 갈라진다. 그래서 하지 않았다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2025년 11월 AWS 서울 리전에 S3를 만들고 EC2 접속 환경을 구성했다. 12월에는 EC2의 Docker에서 서비스를 돌리면서, 7~11월분 과거자료 조회 API를 파트너에게 소개할 수 있는 상태로 정리했다.</li>
+<li>2026년에는 같은 구조 위에 실시간 수집, S-100 변환, 표준 인터페이스가 붙었다. 2026년 10월 실선시험에서 GMT가 이 API 자료로 항로를 계산했다.</li>
+<li>이 구조가 특허(제10-2972883호)의 시스템 구성으로 정리됐다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>아직 테스트 운영 단계이고, 실제 사용자는 과제 참여기관 연구자 1~2명 정도다. "대규모 트래픽을 운영했다"는 식으로 키우면 안 된다.</li>
+<li>처음부터 완성된 구조였다고 쓰면 안 된다. 2025년 여름에 뼈대를 잡았고, 2026년 동안 수집 자동화, 변환, 표준 인터페이스, 신뢰 계층이 차례로 붙었다.</li>
+</ul><p>이런 질문에</p><div class="qq">“시스템을 처음부터 설계해 본 경험”</div><p>원본 위치</p><div class="sr">(2) 0장 시스템 경계 지도, (1) 2025년 6~7월·8~12월, (3) 1번, 개발팀과 논의 5번(파이프라인 실행 흐름)</div></aside>
+</section>
+<section class="case" id="c-1B" data-k="1" style="--c:var(--k1)">
+<div class="cl"><h3>1-B</h3><small><i></i>역량 1 · 경계·데이터 흐름 설계<br>2025년 11월~</small></div>
+<div class="cm"><p class="hd">실데이터와 메타데이터의 저장소 분리</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>S-100 데이터베이스를 DB 하나가 아니라 저장소 두 개로 구성했다. 원본 파일과 변환한 HDF5 타일은 S3에 두고, 모델·변수·dataset_code·예보 회차·유효시각·타일 번호 같은 검색 정보는 MongoDB에 두었다. 두 저장소를 잇는 키는 규칙으로 고정했다. 덕분에 파일을 통째로 받으려는 소비자와 특정 시각·해역의 값만 찾으려는 소비자가 같은 자료를 각자 필요한 방식으로 쓸 수 있었다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>1-A에서 구조를 잡을 때 보니, "DB"라고 부르던 것이 사실 두 가지 일이었다. 하나는 수 GB짜리 격자 파일을 보관하는 일이고, 다른 하나는 그 파일이 무엇인지 찾아주는 일이다. 둘을 한 저장소에 넣으면 파일 크기 때문에 조회가 느려지고, 조회용 인덱스도 파일 저장 구조에 맞춰야 한다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>하는 일에 따라 나눴다. 파일은 객체 저장소(S3)에, 검색 정보는 문서 DB(MongoDB Atlas)에 두었다. 둘을 잇는 키(<code>natural_key</code>)는 사람이 읽을 수 있는 규칙으로 정했다. 예를 들면 원본은 <code>original|noaa|gfs|forecast|wave|{변수}|run=...|step={N}</code>, 변환 타일은 <code>s111|forecast|run=...|tile={idx:03d}</code> 같은 식이다. 같은 키가 다시 들어오면 덮어쓰지 않고 그대로 두게 해서(<code>$setOnInsert</code> upsert) 중복 적재도 막았다.</li>
+<li>문제는 두 저장소가 어긋날 수 있다는 점이다. S3에는 있는데 메타가 없는 파일, 메타는 있는데 파일이 없는 항목이 생길 수 있다. 그래서 업로드 → 메타 등록 순서로 처리하고, 실패하면 이번 회차에 올린 S3 객체를 지우도록 했다.</li>
+<li>파일 경로를 DB에 그대로 넣고 파일 시스템을 직접 조회하는 방법도 있었지만, 경로 규칙이 바뀔 때마다 조회 코드가 깨져서 쓰지 않았다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>원본 GRIB2와 S-111·S-413 타일이 같은 실행 회차 단위로 S3와 MongoDB에 함께 등록되고, API에서 타일 단위로 조회되는 것을 운영 환경에서 확인했다.</li>
+<li>S-102는 따로 구현했다. 사용자가 지정한 영역에 걸치는 타일을 계산해서 S3 다운로드 URL 목록을 돌려준다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>왜 저장소를 나눴는지, 왜 관리형 Atlas를 골랐는지는 당시 기록에 남아 있지 않다. 면접에서 물으면 위의 논리(역할 분리, 조회 성능)로 설명하되, "당시 문서에 그렇게 적었다"고는 말하지 않는 게 안전하다. 나중에 보강할 부분이다.</li>
+<li>S-102를 서버에서 합치지 않고 URL 목록으로 준 이유도 기록에 없다.</li>
+</ul><p>이런 질문에</p><div class="qq">“저장소를 왜 나눴나”</div><p>원본 위치</p><div class="sr">(2) 0장, (3) 1번, 개발팀과 논의 5번·10번(컬렉션 구조)</div></aside>
+</section>
+<section class="case" id="c-1C" data-k="1" style="--c:var(--k1)">
+<div class="cl"><h3>1-C</h3><small><i></i>역량 1 · 경계·데이터 흐름 설계<br>2025년 8월~2026년 5월</small></div>
+<div class="cm"><p class="hd">특허 청구범위를 실제 구현에 맞춰 다시 정리</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>국제공동연구에서 만든 S-100 기반 항로계획 데이터 제공 구조를 특허로 정리해 2026년 5월에 등록했다(제10-2972883호, 공동발명 3인). 변리사 상담에서 과제 이름에 들어간 Gaia-X 연계와 데이터베이스 구조 사이의 관계가 약하다는 지적을 받았고, 그래서 청구범위와 설명 구조를 실제로 구현한 데이터 구축·조회·제공 구조 중심으로 다시 정리했다. 출원 준비, 발명자 협의, 법률사무소 전달, 보정 대응을 직접 맡았다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>특허 일정은 이랬다. 2025년 8월 14~18일 출원 자료 준비와 8월 18일 사내 미팅, 8월 25일 법률사무소 전달, 10월 14~17일 문서 2차 확인, 10월 21일 출원, 12월 29일 보정, 그리고 2026년 5월 29일 등록.</p>
+<p>문제는 과제 이름이 「S-100 표준 기반 항로 계획 데이터베이스 구축 및 가이아엑스 연계 시스템 및 그 방법」이라는 점이었다. 이 이름대로 문서를 쓰면 "Gaia-X와 연계하는 시스템"이 발명의 핵심처럼 읽힌다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>과제 이름을 그대로 기술 구성으로 옮기지 않았다. 그때 Gaia-X 연계는 설계·조사 단계였고, 실제로 돌아가던 건 S-100 데이터 구축과 조회·제공 구조였다. 검증 안 된 부분을 청구범위 중심에 두면 등록 가능성도 낮아지고, 나중에 실제 구현과 문서가 어긋난다.</li>
+<li>그 대신 "가이아엑스 연계"라는 이름이 주는 인상보다 보호 범위가 좁아 보일 수는 있다. 하지만 구현과 문서가 일치했고, 등록까지 받았다.</li>
+<li>어떤 청구항이 구체적으로 어떻게 바뀌었는지는 원본에 없다. 면접에서는 "관계가 약하다는 지적을 받고 청구범위와 설명 구조를 실제 구현 중심으로 다시 정리했다"까지만 말하는 게 안전하다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>등록번호 제10-2972883호. 출원 2025년 10월 21일, 보정 2025년 12월 29일, 등록 2026년 5월 29일. 공동발명자는 조경민·김태희·김현주.</li>
+<li>2026년 6월 ITEA 포털에 성과로 등록했고, 10월 2026년 성과조사에도 반영했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>특허는 구조를 보호하는 문서다. 성능이나 효과를 증명하는 자료는 아니다. "특허로 기술 우수성을 입증했다"는 식으로 쓰지 않는다.</li>
+<li>3명의 공동 성과다. 혼자 한 것처럼 쓰면 안 된다.</li>
+</ul><p>이런 질문에</p><div class="qq">“특허·산출물을 직접 만들어 본 경험”</div><p>원본 위치</p><div class="sr">(1) 2025년 8~12월 특허 실무 단락, 2026년 보고·성과 관리 단락</div></aside>
+</section>
+<section class="case" id="c-2A" data-k="2" style="--c:var(--k2)">
+<div class="cl"><h3>2-A</h3><small><i></i>역량 2 · 표준 재정의·신뢰 경계<br>2025년 12월</small></div>
+<div class="cm"><p class="hd">Gaia-X의 역할을 다시 정의하고 연구목표 수정안 작성</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>연구개발계획서는 Gaia-X를 S-100 데이터베이스와 데이터를 직접 주고받는 저장소·플랫폼으로 전제하고 있었다. Gaia-X Trust Framework와 GXDCH 문서를 확인해 보니, Gaia-X는 데이터를 저장하거나 연계하는 엔진이 아니었다. 참여자와 서비스의 신원·규정 준수를 검증해서 자격증명을 발급하는 신뢰·컴플라이언스 프레임워크였다. 이를 근거로 3차년도 목표를 'Gaia-X 신뢰 프레임워크 기반 데이터스페이스 온보딩 구조 설계'와 'MCP MSR 기반 기상정보 서비스 등록·연계 설계'로 고치는 변경 전후안과 사유서를 작성해 내부 의사결정에 올렸다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>과제의 중심은 MCP였고, Gaia-X는 계획서에 들어간 한 줄 때문에 대응 부담이 큰 항목이었다. 원래는 Gaia-X 본체를 외부에서 완성하면 우리는 연계만 하면 되는 구조였다. 그런데 연계가 늦어지면서 국내에서 직접 개발하는 쪽으로 바뀌어 있었다.</p>
+<p>이 상태에서 계획서 문구를 글자 그대로 읽으면 "Gaia-X와 데이터를 주고받는 S-100 DB"를 만들어야 한다. 그런데 Gaia-X에는 그런 기능이 없다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>문서를 근거로 역할을 다시 정리했다. Architecture Document, Identity Credentials Access Management, Data Exchange 세 문서를 확인했다. Gaia-X가 정하는 건 신뢰·인증·협상 단계까지이고, 실제 데이터 전송을 어떻게 구현할지는 당사자가 정할 일이었다. 이 내용을 「변경 전후안」, 사유서, 증빙 보고서 목차로 만들어 12월 3일 내부회의 안건으로 올렸다.</li>
+<li>S-100 DB 구축·최적화 목표는 손대지 않았다. 문제가 있는 문장만 고쳤다. 이걸 구분하지 않으면 목표 전체를 낮춘 것처럼 보이기 때문이다.</li>
+<li>계획서 목표를 바꾸려면 사유와 증빙이 필요해서 문서 작업과 설득에 품이 들었고, 성과 문구도 약해졌다. 대신 실제로 만들 수 있는 것(온보딩 구조, 서비스 등록·연계)으로 범위를 좁혔고, 1년 뒤 시연까지 갔다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>이 판단은 실제 구현으로 이어졌다. 2026년 9월 non-production 자격증명을 발급받았고, 10월에 Weather API ↔ Blue-X ↔ Web-ECDIS 한 사이클과 GMT SRP 2차 연계를 확인했다.</li>
+<li>2026년 2월에는 Gaia-X 회원 자격이 어디까지 필요한지 따져 봤다. 목적은 GXDCH 같은 구현체를 통해 자격증명을 받는 것이고, 구현 개발이나 투표 같은 회원 역할은 필요 없다고 판단했다. 그래서 2026년을 끝으로 멤버십을 해지하겠다는 문의를 국문·영문으로 작성했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>12월 3일에 올린 변경안이 최종 승인됐는지는 기록에서 확인되지 않는다. "목표를 변경했다"보다 "변경안과 사유서를 작성해 올렸다"가 정확하다.</li>
+<li>"Gaia-X를 잘못 알고 있던 걸 바로잡았다"는 식으로 쓰면 과하다. 계획서 문구와 실제 표준 문서가 다르다는 걸 확인하고 해석을 정리한 일이다.</li>
+</ul><p>이런 질문에</p><div class="qq">“요구사항이 모호할 때 어떻게 정의하나”</div><p>원본 위치</p><div class="sr">(2) 5.1, (1) 2025년 12월(3차년도 연구목표 변경안), 2026년 EDC/Gaia-X 단락</div></aside>
+</section>
+<section class="case" id="c-2B" data-k="2" style="--c:var(--k2)">
+<div class="cl"><h3>2-B</h3><small><i></i>역량 2 · 표준 재정의·신뢰 경계<br>2026년 8~9월</small></div>
+<div class="cm"><p class="hd">연구용 PoC와 정식 인증을 나눈 2단계 전략</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>정식(production) 자격증명을 받으려면 EV SSL 인증서가 필요한데, 그 비용(연 50만~60만 원)을 연구비로 처리할 수 없었다. 또 2026년 8월 Gaia-X 기술팀이 연구·PoC 목적이면 non-production으로 진행하라고 안내했다. 그래서 연구 시연은 non-production 자격증명으로 먼저 하고, 실제 배포가 필요해지면 그때 production으로 넘어가는 2단계 전략을 세웠다. 성과 문구도 'non-production PoC'로 통일해서, 연구 시연이 인증 획득으로 읽히지 않게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>Gaia-X 정식 자격증명은 도메인 소유를 증명하는 EV SSL이나 eIDAS 인증서가 있어야 받을 수 있다. 이 비용은 회사 인증 성격이고 쓰임새가 범용적이라 과제비로 처리할 수 없다는 답을 받았다. 8월 11일에는 Gaia-X 기술팀(Yassir Sellami)도 연구·PoC 목적이면 non-production으로 하라고 안내했다. 한편 10월 18~20일 파트너 실증 일정은 이미 잡혀 있었다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>단계를 나눴다. non-production VC로 PoC를 먼저 끝내고, 실제 배포 요구가 생기면 production으로 넘어간다. 9월에 non-production VC를 받았고, LEI 발급 절차(did:web 게시 → 법인 VC 초안 → Notary 검증 → VP 서명 → GXDCH 제출)를 문서로 정리했다.</li>
+<li>production으로 바로 가는 방법은 비용 문제도 있고, 발급이 늦으면 한두 달이 걸려 10월 실증에 맞출 수 없었다.</li>
+<li>그 대신 검증 범위가 줄었다. 공식 신뢰목록·GXDCH 인정, 인증서 폐기 조회, 전체 SHACL 적용, 운영용 적합성 인증은 이번 PoC로는 입증할 수 없게 됐다. 그래서 성과 문구를 낮춰서 통일했다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 9월 non-production VC 발급(Wizard lab, 시험용 LEI).</li>
+<li>2026년 10월 Blue-X 경유 한 사이클과 GMT SRP 2차 연계 확인.</li>
+<li>Materna가 준 VC의 발급 주체를 따라가 보니 Materna 테스트용 자격증명이었다. 이후 Gaia-X 기술팀과 연구용 검증 범위를 협의했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>"Gaia-X 인증을 획득했다"고 쓸 수 없다. non-production PoC다.</li>
+<li>비용은 기록마다 50만 원, 50~60만 원 등으로 조금씩 다르다. "연 50만~60만 원 수준"으로 쓰고, 정확한 금액을 물으면 "당시 확인한 범위"라고 말하는 게 안전하다.</li>
+</ul><p>이런 질문에</p><div class="qq">“제약이 있을 때 범위를 어떻게 줄이나”</div><p>원본 위치</p><div class="sr">(2) 5.2, (3) 5번, blue-x 설계이력 (09.11) 현황정리·(10.01) VC 발급 절차</div></aside>
+</section>
+<section class="case" id="c-2C" data-k="2" style="--c:var(--k2)">
+<div class="cl"><h3>2-C</h3><small><i></i>역량 2 · 표준 재정의·신뢰 경계<br>2026년 9~11월</small></div>
+<div class="cm"><p class="hd">Blue-X 중앙형 중개에서 내린 세 가지 경계 결정</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>분산형 커넥터 대신 중앙형 중개(Blue-X)를 택했다. 소비자는 포털이 발급한 접속 주소로 GET 요청만 보내고, 자격증명 검증은 경계 계층에서 끝나도록 설계했다. 소비자별 어댑터 컨테이너는 두지 않았고, 접속 키는 세션이 아니라 소비자 계정에 묶었으며, 데이터 제공 API에는 인증 로직을 넣지 않았다. 덕분에 소비자 쪽은 설정을 한 번만 바꾸면 되고, 세션 만료와 계약 상태는 포털 안에서 관리된다. 2026년 10월 Web-ECDIS와 GMT SRP가 이 경로로 데이터를 받는 것을 확인했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>2차 리뷰 이후 국내 KPI 일정 때문에 짧은 기간 안에 구현해야 했다. 목표는 Web-ECDIS(소비자) ↔ Blue-X(중개·검증) ↔ Weather API(제공자) 3자 연계를 블루맵 내부에서 시연하고, 같은 방식을 GMT SRP에도 적용하는 것이었다. 접근 순서는 소비자 가입 → VC 사전등록·검증 → 세션 연결 → 포털 도메인 아래 접속 주소(<code>/access/{접속키}/{서비스ID}/…</code>) 발급이다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>소비자별 어댑터 컨테이너를 두지 않았다. 노드 하나에서 처리하고, 소비자는 접속 주소로 GET만 보낸다. 소비자별로 격리하거나 따로 확장하기는 어려워진다. 대신 소비자 쪽 개발은 주소 하나 바꾸는 걸로 끝나고, 여러 기관을 인스턴스 하나로 받을 수 있다. 10월 1일 이사님도 "단말 노드마다 컨테이너를 두는 건 오버스펙"이라고 피드백했다.</li>
+<li>접속 키는 세션이 아니라 소비자 계정에 묶었다. 키가 노출되면 세션 만료로는 막을 수 없고 계정 단위로 다시 발급해야 한다는 단점이 있다. 대신 소비자 시스템 설정은 한 번만 바꾸면 되고, 세션·계약이 유효한지는 서버 안에서 관리한다. 만료되면 같은 URL이 403을 돌려준다.</li>
+<li>Weather API에는 인증 로직을 넣지 않았다. 신뢰 검증을 경계 계층에 모으고 데이터 제공 서비스는 건드리지 않으려는 선택이었다. 원본에 단점으로 적혀 있진 않지만, 이 구조로는 Weather API로 직접 들어오는 호출을 기술적으로 막지 못한다(해석). 실제로 10월 모니터링에서 Weather API를 직접 훑는 크롤러·스캐너 트래픽이 잡혔다. 이를 보완할 2차 방향(포털을 데이터 경로에서 빼고 Weather API에 토큰 검증 미들웨어만 추가)은 방향만 적어 두었고 구현하지 않았다.</li>
+<li>세션과 계약을 따로 관리했다. 세션 기간은 관리자가 정하고(최대 90일) VC 유효기간을 넘지 않게 했다. 계약은 카탈로그 탐색 → 선택 → negotiate 순으로 맺는다. 둘을 나눈 이유는, 접속이 살아 있어도 계약이 끝났으면 데이터를 주면 안 되기 때문이다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 10월 Weather API ↔ Blue-X ↔ Web-ECDIS로 수집 → S-100 변환 → API 제공 → VC 검증 → 계약·중계 → 전자해도 표시까지 한 사이클을 확인했다.</li>
+<li>10월 18~20일 Blue-X를 거친 GMT SRP 2차 연계를 마쳤고, 그 자료가 실선시험 항로계산에 쓰인 것을 확인했다.</li>
+<li>GCP VM 사양을 올려 서울 리전으로 옮기고, Nginx 리버스 프록시, Let's Encrypt HTTPS, systemd, GitHub Actions 자동배포를 구성했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>중앙형 커넥터 PoC다. "데이터 스페이스 커넥터를 구현했다"고 하면 EDC 같은 분산 구조로 오해받는다.</li>
+<li>자격증명은 non-production이고, 공식 SHACL 전체·인증서 폐기 조회·GLEIF 실제 등록 상태는 검증하지 않는다.</li>
+</ul><p>이런 질문에</p><div class="qq">“경계를 어떻게 나누나”</div><p>원본 위치</p><div class="sr">(2) 5.3, blue-x 설계이력 (09.11) Portal 연계 계획·(10.01) blue-x 아키텍처 위치</div></aside>
+</section>
+<section class="case" id="c-2D" data-k="2" style="--c:var(--k2)">
+<div class="cl"><h3>2-D</h3><small><i></i>역량 2 · 표준 재정의·신뢰 경계<br>2026년 9~10월</small></div>
+<div class="cm"><p class="hd">자격증명 검증 4.410초를 1.839초로</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>자격증명 검증에 4.4초가 걸리는 원인을 구간별로 측정해 보니, 시간 대부분이 외부 DID 문서 3개 조회(1.701초)와 인증서 3종 순차 다운로드(각 0.85~0.9초)에 들어가고 있었다. 서로 독립적인 조회를 병렬로 바꿔 2.4초로 줄였고, 이어서 DID 응답이 오는 순서대로 검사를 시작하게 바꿔, 같은 자격증명으로 한 로컬 비교시험에서 4.410초를 1.839초로 줄였다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>9월 25일 연계를 확인하는데 ping 응답에 4.7초, 데이터 요청에 1.52초가 걸렸다. 데이터 전송보다 앞단에서 인증서를 다시 확인하는 부분이 느린 것 같았다. 짐작으로 코드를 고치지 않고, 구간을 나눠서 측정부터 했다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>측정 결과는 이랬다. DID 문서 3개 조회 1.701초(3개를 동시에 조회한 전체 대기 시간), vc-jwt.io 인증서 0.888초, Notary 인증서 0.900초, Compliance 인증서 0.853초(이 셋은 순서대로 받음), 나머지 검사·처리 0.068초. 합계 4.410초다.</li>
+<li>서명·스키마·기간·참조 대조를 다 합쳐도 0.068초밖에 안 되니, 코드를 최적화해서 얻을 건 거의 없었다. 줄일 수 있는 건 네트워크 왕복뿐이었다.</li>
+<li>1차로 인증서 다운로드 3건을 병렬로 바꿔 2.4초로 줄였다.</li>
+<li>2차로 DID 응답이 오는 순서대로 검사를 시작하게 바꿔 1.839초까지 줄였다. 실패했을 때 어느 조회가 원인인지 로그를 나눠서 읽어야 하는 불편이 생겼고, 병렬로 해도 왕복 시간 자체는 남는다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 10월 1일, 같은 자격증명으로 한 로컬 비교시험에서 4.410초 → 1.839초(약 58% 단축).</li>
+<li>이 수치는 인증서 조회·검증 구간 값이다. Weather API의 데이터 응답 시간이나 DB 조회 KPI와는 재는 대상이 다르다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>"API 응답속도를 58% 개선했다"라고 쓰면 틀린다. 로컬 비교시험에서 잰 검증 구간 값이다.</li>
+<li>따로 약 1.87초 → 1.02초라는 기록도 있지만, 앞 시험과 실행 조건이 같은지 확인되지 않아 하나로 이어진 개선으로 묶지 않았다.</li>
+</ul><p>이런 질문에</p><div class="qq">“성능 개선 경험”</div><p>원본 위치</p><div class="sr">blue-x 설계이력 (09.25) 연계 확인, (2) 5.3, (3) 5번·성능 수치 표</div></aside>
+</section>
+<section class="case" id="c-2E" data-k="2" style="--c:var(--k2)">
+<div class="cl"><h3>2-E</h3><small><i></i>역량 2 · 표준 재정의·신뢰 경계<br>2026년 11월 30일</small></div>
+<div class="cm"><p class="hd">파트너의 실제 등록 실패 리포트 분석</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>파트너가 보낸 실제 등록 실패 리포트를 분석했다. 화면에 '만료'로 뜬 이유는 기관 자격증명의 만료 시점과 인증 체인의 만료 시점이 서로 달랐기 때문이었다. 이 차이를 설명하고 재검증 절차를 안내했고, 혼동을 주던 이용 기한 문구도 수정본에서 뺐다. 최종 재검증 결과는 파트너 회신 전이라 성과로 넣지 않았다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>11월에 GMT 이재욱 책임이 실제 등록 실패 리포트를 보내왔다. 리포트에 검사 항목이 많아서, 어느 게 진짜 실패이고 어느 게 표시만 헷갈리게 된 건지 가려내지 않으면 "자격증명이 만료됐다"는 잘못된 결론으로 가기 쉬웠다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>리포트를 항목별로 하나씩 대조했다. 실패처럼 보인 원인은 서명이나 해시 불일치가 아니었다. 기관 VC의 만료 시점과 인증 체인의 만료 시점이 달라서 생긴 표시상 혼동이었다. 이 차이를 설명하는 안내문과 재검증 절차를 작성했다.</li>
+<li>바로 재발급을 요청하는 방법도 있었지만, 실제로 만료된 게 아니라면 파트너 일정만 늦어진다.</li>
+<li>우리가 확인할 수 있는 건 원인 설명과 안내까지다. 성공 여부는 파트너가 다시 검증해 봐야 알 수 있다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>원인 분석과 재검증 안내문 작성을 마쳤고, 혼동을 주던 'Blue-X 이용 기한' 문구를 수정본에서 삭제했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>최종 재검증 결과는 기록에서 확인되지 않았다. "등록 실패를 해결했다"가 아니라 "원인을 분석해 안내했다"로 쓴다. 면접에서는 이렇게 선을 긋는 게 오히려 신뢰를 준다.</li>
+</ul><p>이런 질문에</p><div class="qq">“장애 원인 분석·대외 대응”</div><p>원본 위치</p><div class="sr">(2) 5.3 장애 분석, (1) 2026년 EDC/Gaia-X 단락</div></aside>
+</section>
+<section class="case" id="c-3A" data-k="3" style="--c:var(--k3)">
+<div class="cl"><h3>3-A</h3><small><i></i>역량 3 · 과한 기술 덜어내기<br>2026년 1월</small></div>
+<div class="cm"><p class="hd">Airflow를 직접 돌려 보고 접은 뒤 crontab + MongoDB 제어 문서로</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>수집 스케줄링에 Airflow를 직접 설치하고 샘플 DAG 실행까지 해 봤다. 그런데 1GB 메모리 인스턴스에서 DAG 하나를 돌리자 같은 서버의 다른 서비스 페이지에 접속이 안 됐고, 그래서 Airflow는 쓰지 않기로 했다. 대신 이미 쓰고 있던 MongoDB에 제어용 문서 두 개를 두고 일시정지·재개, 중복 실행 방지, 단계별 카운터, 실패 단계 기록을 구현해 운영 화면에서 볼 수 있게 했다. 꼭 필요한 기능 세 가지만 남기고 나머지는 덜어냈다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>실시간 수집을 자동화하려면 최소한 세 가지가 필요했다. 정해진 시각에 실행할 것, 같은 작업이 겹쳐 돌지 않을 것, 실패하면 어디서 실패했는지 남길 것.</p>
+<p>Airflow는 이걸 다 해 주지만 scheduler·메타데이터 DB heartbeat·webserver·executor가 계속 떠 있어야 한다. 당시 서버는 t3.micro(1GB)였고, 그 위에서 API와 수집이 같이 돌고 있었다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>직접 돌려 보고 결정했다. 설치하고 샘플 DAG를 실행해 봤는데, DAG 하나만 돌려도 같은 인스턴스의 다른 서비스 페이지에 접속할 수 없었다. 설정 문제가 아니라 자원이 모자란 문제라는 걸 확인하고 방향을 바꿨다.</li>
+<li>선택지는 셋이었다.<ul>
+<li>(a) Airflow를 유지하고 인스턴스 사양을 올린다 → 월 비용이 는다.</li>
+<li>(b) cron만 쓴다 → 중복 방지와 실패 기록이 없다.</li>
+<li>(c) cron에 MongoDB 제어 문서를 붙인다 → 필요한 세 기능을 이미 쓰던 저장소로 해결한다.</li>
+</ul>
+</li>
+<li>(c)를 골랐다. <code>ingestion_control</code>은 문서 하나로, <code>enabled</code>(일시정지·재개), <code>running</code>(중복 실행 방지), 마지막 실행 요약을 담는다. <code>ingestion_runs</code>는 소스·모델·변수·회차 단위로 예정 스텝, 단계별 카운터(downloaded/uploaded/mongo_written/failed), 실패 단계(retrieve/s3/mongo)를 남긴다. <code>/ingestion</code> 페이지에서 최근 실행, 성공·실패, Pause/Resume을 볼 수 있다.</li>
+<li>대신 DAG 단위 재시도와 백필 기능은 없다. 이게 나중에 실제로 문제가 됐고, 5-F에서 백필을 따로 설계하게 됐다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>운영 스택은 지금도 Linux + Python + crontab이고, 2026년 10월 SRP 패키징도 같은 구조 위에 올렸다(<a class="cx" href="#c-4B">4-B</a>).</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>"Airflow를 써 봤다"와 "Airflow로 운영했다"는 다르다. 확인한 건 설치, 샘플 실행, 자원 한계까지다.</li>
+<li>재시도·백필이 없는 건 구조적인 한계로 남아 있다. 이 단점을 먼저 말할 수 있어야 이 사례가 설득력이 생긴다.</li>
+</ul><p>이런 질문에</p><div class="qq">“기술 선택의 이유”</div><p>원본 위치</p><div class="sr">(2) 1.1, (1) 2026년 1월 인프라 단락, 개발팀과 논의 4번(제어 문서·lock)</div></aside>
+</section>
+<section class="case" id="c-3B" data-k="3" style="--c:var(--k3)">
+<div class="cl"><h3>3-B</h3><small><i></i>역량 3 · 과한 기술 덜어내기<br>2026년 3월</small></div>
+<div class="cm"><p class="hd">수집 간격 재설계와 S3 수명주기</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>NOAA GFS를 0~120시간 구간에서 1시간 간격으로 받다 보니 수집 용량이 너무 커졌다. 그래서 수집 스텝을 ECMWF IFS 체계(0~144시간은 3시간, 150~360시간은 6시간)에 맞춰 다시 설계해 수집 파일 수를 약 57% 줄였고, 기존 데이터 약 596GB를 정리했다. S3에는 버킷 전체에 60일이 지나면 Glacier Instant Retrieval로 옮기는 수명주기 규칙을 걸었다. 지우지 않고 싼 저장 계층으로 옮겨서 과거 자료 조회는 계속 되게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>원천마다 예보 스텝 간격이 달랐다. NOAA를 1시간 간격으로 받으면 같은 기간에 파일이 두 배 넘게 쌓이고, 두 원천을 같이 쓰는 소비자는 회차와 스텝을 맞춰 읽기 어렵다. 용량은 저장비만의 문제가 아니었다. 수집 시간, 변환 시간, 실패 확률까지 같이 늘어난다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>시간 해상도를 줄이고 간격을 맞췄다. 1시간에서 3시간으로 바꾸면서 단기 구간의 세밀함은 잃었지만, 저장·전송량이 줄고 ECMWF와 스텝 체계가 맞춰졌다. 이 손해는 사용자에게 그대로 간다. 일부 시간대의 예보 간격이 넓어진다는 뜻이라서, "용량을 줄였다"만 말하면 안 된다.</li>
+<li>삭제하지 않고 저장 계층을 옮겼다. 사용자 대부분이 최근 데이터를 쓴다고 봤지만 과거 자료를 찾는 요구도 있었다. 그래서 삭제 규칙은 두지 않고, 60일 뒤 Glacier Instant Retrieval로 옮기는 규칙만 걸었다. 다만 저장 등급이 낮아지니 과거 데이터를 다룰 때는 비용과 조건을 따로 봐야 한다.</li>
+<li>지우기 전에 안전장치부터 걸었다. S3와 MongoDB 양쪽에서 dry-run으로 삭제 대상을 확인한 뒤에 기존 데이터를 지웠다. 596GB를 지우는 작업이라 이 순서를 빼먹으면 되돌릴 수 없다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>수집 파일 수 약 57% 감소(노션에는 사전 추정치로 기록), 기존 데이터 약 596GB 정리.</li>
+<li>S3 Glacier로 옮긴 뒤에도 과거 데이터 조회가 정상 동작하는 것을 확인했다.</li>
+<li>기존 수집 단위는 변수 7개(WIND·WDIR·UGRD·VGRD·HTSGW·PERPW·DIRPW) × 209스텝 = 낱개 파일 1,463개였다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>57%는 실측으로 확정한 값이 아니라 사전 추정치로 기록돼 있다. "57% 절감을 검증했다"가 아니라 "약 57% 감소(추정)"로 쓴다.</li>
+<li>596GB는 지운 데이터 양이지 절감한 비용이 아니다. 금액으로 바꾸려면 따로 계산해야 하는데, 그 계산은 기록에 없다.</li>
+</ul><p>이런 질문에</p><div class="qq">“비용·용량 절감 경험”</div><p>원본 위치</p><div class="sr">(2) 1.2, (3) 7번 운영 중 치른 비용, (1) 2026년 3월</div></aside>
+</section>
+<section class="case" id="c-3C" data-k="3" style="--c:var(--k3)">
+<div class="cl"><h3>3-C</h3><small><i></i>역량 3 · 과한 기술 덜어내기<br>2026년 1월·6월</small></div>
+<div class="cm"><p class="hd">Kafka를 보류하고 MQTT 경량 설계안으로</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>소비자가 새 데이터가 들어왔는지 알려면 주기적으로 폴링하는 방법밖에 없었다. 1월에는 Kafka로 '수집 완료' 이벤트만 보내고 저장·조회는 기존 S3와 API를 그대로 쓰는 구조를 설계했지만, 스택이 무거워서 보류했다. 6월에는 Mosquitto 1대, QoS 0, clean session, retain 미사용, 리플레이 없음으로 최소화한 MQTT 설계안을 만들었다. 메시지에는 메타데이터와 API·S3 주소만 넣고, 구독자는 기존 REST API로 데이터를 받게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>예보는 하루에 여러 회차 들어온다. 소비자는 새 회차가 언제 왔는지만 알면 나머지는 기존 API로 가져갈 수 있다. 문제는 그 알림을 얼마나 무거운 방식으로 보낼지였다. 이 과제의 소비자는 연구기관 몇 곳이고, 알림을 놓쳐도 다음 회차가 오면 대부분 따라잡을 수 있다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>1차안(Kafka): 데이터는 싣지 않고 수집 완료 이벤트만 보내는, 교과서적인 구조였다. 하지만 브로커, 운영 도구, 모니터링까지 붙이면 이 규모에서는 유지 비용이 얻는 것보다 크다고 보고 보류했다.</li>
+<li>2차안(MQTT): 구성 요소를 최소한으로 줄였다. 연결이 끊긴 동안 온 알림은 잃어버려도 된다고 보고, 다음 수집 주기에 다시 온다는 걸 전제로 했다. 유실 복구가 정말 필요해지면 retain이나 persistent session을 검토하기로 했다. 외부에 노출할 때는 TLS와 클라이언트 인증을 적용하도록 적어 두었다.</li>
+<li>데이터 자체를 메시지로 밀어 넣는 방식은 쓰지 않았다. 격자 파일은 크고, 브로커를 파일 전송 경로로 쓰면 실패했을 때 재전송·보관 정책을 새로 만들어야 한다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>두 안 모두 설계 단계에서 멈췄고 구현하지 않았다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>"MQTT 알림을 구축했다"고 쓰면 안 된다. 무거운 스택을 덜어낸 판단을 보여주는 사례지 구현 사례가 아니다. 포폴에 넣을 때는 "설계 검토"라고 표시한다.</li>
+</ul><p>이런 질문에</p><div class="qq">“아키텍처 대안 비교”</div><p>원본 위치</p><div class="sr">(2) 4.3, (1) 2026년 SECOM·MQTT 단락</div></aside>
+</section>
+<section class="case" id="c-3D" data-k="3" style="--c:var(--k3)">
+<div class="cl"><h3>3-D</h3><small><i></i>역량 3 · 과한 기술 덜어내기<br>2026년 5월</small></div>
+<div class="cm"><p class="hd">서버 역할을 나눠 비용이 두 배가 되는 걸 피한 판단</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>변환기가 지금 로직으로는 메모리를 최대 12.5GB까지 쓴다는 걸 확인하고 인스턴스를 중간 사양으로 올렸다. 그런데 수집과 SECOM 인터페이스를 둘 다 그 사양으로 돌리면 비용이 두 배가 된다. 그래서 경량 SECOM을 별도의 작은 인스턴스로 떼어 냈다. EBS 스냅샷 이전이 너무 느려서 EBS를 직접 옮기고 도메인을 붙여 파이프라인을 완성했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>변환기를 운영 서버에 넣으려면 메모리가 필요했는데, 기존 micro(1GB)로는 안 됐다. medium(3~4GB)으로 올리면 수집은 돌릴 수 있지만, SECOM 인터페이스까지 medium을 쓰면 인스턴스 두 대 값을 내야 했다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>(a) 둘 다 medium: 가장 단순하지만 비용이 두 배다.</li>
+<li>(b) 인스턴스 하나에 다 올림: 메모리를 서로 차지하려 해서 수집과 변환이 서로를 밀어낸다. 5-B에서 확인한 것처럼 변환은 순간적으로 메모리를 크게 쓴다.</li>
+<li>(c) 수집·변환은 medium에, SECOM은 형식만 맞춘 경량 서버로 micro에: 이걸 골랐다. URL, 포매팅, 형식만 SECOM처럼 맞춘 Flask 서버를 포트를 나눠 올리고 수집 서버와 분리했다. 다만 이 SECOM은 정식 구현이 아니라 시험 연계 수준이다. SECOM 1차 구현이 인터페이스 동작 확인 수준이었고 암호화는 구현하지 않았던 것과 같은 맥락이다(<a class="cx" href="#c-4C">4-C</a> 참고).</li>
+<li>EBS 스냅샷 이전이 너무 느려서 직접 옮기는 방식으로 바꿨다. 작업 시간은 더 들었지만, 그날 안에 도메인을 붙여 파이프라인을 완성하는 게 먼저였다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 5월 19일 변환기 1차 연계, 5월 20일 경량 SECOM 연계 완료. 이후 수집 → 변환 → 저장 파이프라인이 한 흐름으로 돌았다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>경량 SECOM은 시연·시험용이다. "SECOM 서버를 개발해 운영했다"고 쓰면 정식 연계와 헷갈린다.</li>
+<li>비용을 얼마나 아꼈는지는 기록에 없다. medium 두 대 대신 medium 한 대와 micro 한 대로 구성했다는 구조적인 사실까지만 말할 수 있다.</li>
+</ul><p>이런 질문에</p><div class="qq">“인프라 비용 판단”</div><p>원본 위치</p><div class="sr">개발팀과 논의 5번, (2) 4.1</div></aside>
+</section>
+<section class="case" id="c-4A" data-k="4" style="--c:var(--k4)">
+<div class="cl"><h3>4-A</h3><small><i></i>역량 4 · 깨지 않는 통합<br>2026년 6월 16일</small></div>
+<div class="cm"><p class="hd">GET /api/latest — 파라미터 조합 API를 응답 하나로</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>기존에는 파일 하나를 받으려면 파라미터 여섯 개를 조합해야 했다. 게다가 EDC·MCP에는 엔드포인트 하나만 자산으로 등록할 수 있어서 중간에 프록시 계층이 필요했다. 이걸 파라미터 없는 <code>GET /api/latest</code> 한 번으로 바꿨다. 호출하면 그 시점의 전체 예보 파일, 변수 설명, 다운로드 URL이 담긴 JSON이 온다. 응답은 STAC 관례에 맞춰 <code>assets</code>와 <code>href</code>를 쓰고, 다운로드 링크는 파일마다 1시간 뒤 만료되는 presigned URL로 준다. 기존 파라미터 조회 API는 그대로 남겼다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>기존 조회는 <code>source + dataset_code + model + variable + run_time_utc + step_hours</code>를 다 맞춰야 파일 하나가 나왔다. 사람이 쓰기엔 불편한 정도였지만, EDC·MCP 연계에서는 큰 걸림돌이었다.</p>
+<p>둘 다 엔드포인트 하나를 자산으로 등록하는 방식이라, 파라미터 조합이 필요한 엔드포인트를 등록하려면 앞에 프록시·변환 계층을 하나 더 둬야 했다. 연계할 때마다 그 계층을 관리해야 한다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>manifest 하나로 가기로 했다. 응답 구조는 <code>schema_version</code>(계약 버전), <code>issued</code>(generated_at·expires_at), <code>summary</code>(파일 수·변수 목록), <code>variables</code>(단위·방향·설명), <code>assets</code>(변수별 헤더 + <code>steps[]</code>: step_hours·valid_time_utc·href·size_bytes·s3_key)다. 클라이언트는 파라미터를 조립할 필요 없이 완성된 묶음을 통째로 받으면 된다.</li>
+<li>단점은 응답이 커진다는 것이다. 필요 없는 변수까지 목록으로 받게 된다. 그래서 기존 <code>/api/griddata</code>는 없애지 않고 같이 두었다. 특정 값만 필요한 소비자는 계속 파라미터 조회를 쓰면 된다.</li>
+<li>필드 이름은 <code>url</code>이 아니라 <code>href</code>로 했다. STAC 관례를 따르면 EDC의 asset 용어와 맞아서 연계 파트너에게 따로 설명할 필요가 없다. 구현 전이라 이름을 바꾸는 데 드는 비용이 없을 때 정할 수 있었다.</li>
+<li>시점을 나타내는 키는 변수 종류에 따라 다르게 했다. NOAA 예보는 모델 실행 회차가 있어서 <code>run_time_utc</code>를 쓰고, EOT20 조위는 계산값이라 회차가 없으니 <code>date</code>를 쓴다. <code>dataset_code</code>(original/computed)는 변수 전체에 해당하는 성격이라 step마다 반복하지 않고 헤더에 한 번만 넣었다. 이렇게 하지 않으면 "조위 파일에 run_time이 비어 있다"는 문의가 들어온다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 6월 16일 기능 추가 완료. 이 엔드포인트를 그대로 MCP 서비스 명세(DLR 템플릿)의 input/output으로 제출했다.</li>
+<li>튀르키예 컨소시엄에 조위 추가와 엔드포인트 변경을 알리고 <code>download_latest.py</code>와 README를 배포했다. 이후 실제로 쓰는 것을 확인했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>인증이 없는 공개 엔드포인트다. 실제로 스캐너·크롤러 트래픽이 들어왔다(<a class="cx" href="#c-5E">5-E</a>). "보안을 고려해 설계했다"고 쓰면 안 된다.</li>
+<li>"전체 서비스를 엔드포인트 하나로 통합했다"는 과장이다. 격자 조회용 <code>/api/griddata</code>는 그대로 있고, manifest는 그 위에 소비자용 창구를 하나 더 낸 것이다.</li>
+</ul><p>이런 질문에</p><div class="qq">“API 설계 경험”</div><p>원본 위치</p><div class="sr">(2) 3.2, 기상api (06.16) 데이터 제공방식 단순화(확정 스키마 표 포함), (3) 1번</div></aside>
+</section>
+<section class="case" id="c-4B" data-k="4" style="--c:var(--k4)">
+<div class="cl"><h3>4-B</h3><small><i></i>역량 4 · 깨지 않는 통합<br>2026년 9~10월</small></div>
+<div class="cm"><p class="hd">GMT SRP — 주소는 그대로, 부하는 다른 인스턴스로, 수집은 한 번만</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>항로계획 시스템은 최신 완성 회차의 파랑 원본 209개를 384시간까지 한 묶음으로 받아야 했는데, 기존 크론은 변수 7개만 수집하고 있었다. 도메인은 그대로 두고, 기존 인스턴스의 Nginx에서 <code>/api/latest-forecast</code> 경로만 새 인스턴스로 넘겨 부하를 물리적으로 나눴다. 수집은 하나로 합쳤다. 같은 원본으로 기존 조회용 산출물과 SRP용 ZIP을 함께 만들어, 같은 데이터를 두 번 받지 않게 했다. 전체 회차 시험에서 원본 209개, 추출 623개, ZIP 약 2.25GiB, 처리 14분 26초를 기록했고, 10월 18~20일 2차 연계에서 이 자료가 실제 항로계산에 쓰인 것을 확인했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>문제가 두 개 겹쳐 있었다.</p>
+<ul>
+<li>기존 인스턴스는 사양을 올릴 수 없는데, 10분 간격 NOAA 확인 크론과 SRP 패키징이 겹치면 서버가 죽을 수 있었다.</li>
+<li>SRP는 요청할 때마다 최신 회차 전체를 받아야 해서, 그대로 만들면 같은 원본을 포장만 다르게 두 번 받게 된다.</li>
+</ul></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>경로 라우팅으로 인스턴스를 나눴다. SRP 전용 API를 IP가 다른 새 인스턴스에 두고, 도메인(<code>weather-api.bmap.kr</code>)은 그대로 둔 채 기존 인스턴스의 Nginx에서 <code>/api/latest-forecast</code>(구 <code>/api/noaalatest</code>)만 새 인스턴스로 보냈다. 인스턴스 두 대를 운영·배포해야 하는 부담은 생겼다. 대신 소비자 주소는 바뀌지 않고, SRP 패키징이 기존 조회에 영향을 주지 않는다.</li>
+<li>한 번 받아서 두 용도로 쓰게 했다. 최신 완성 회차 원본 209개를 한 번만 받아 ZIP으로 묶어 S3에 올리고(SRP용), 같은 원본에서 기존 7개 변수를 뽑아 기존 조회용 산출물을 만든다. SRP 요청이 오면 크론이 미리 만들어 둔 최신 ZIP을 준다.</li>
+<li>처음에는 요청이 올 때 최신 회차를 받아 주는 API를 생각했다. 하지만 같은 데이터를 포장만 바꿔 두 번 받는 건 비합리적이라, 서버 용량과 실제 처리량을 확인한 뒤 수집을 하나로 합쳤다.</li>
+<li>그 대신 회차가 언제 완성되는지를 관리해야 한다. ZIP이 완성되기 전에 요청이 오면 이전 회차를 주거나 기다리게 해야 하고, 큰 ZIP을 만드는 시간(한 회차 14분 26초)을 스케줄 안에 확보해야 한다. 그래도 중복 다운로드가 서버와 원천 양쪽에 더 큰 부담이라 이쪽을 택했다.</li>
+<li>그 밖에, 완료 판정을 '전부 성공 아니면 실패'에서 제품(product)별 완료 추적으로 바꿨다. 한 변수가 늦게 와도 나머지 산출물까지 같이 실패하지 않게 하려는 것이다. <code>crontab.srp</code>에는 <code>flock</code>을 걸어 크론이 겹쳐 돌지 않게 했고, 설정값은 <code>srp.env.example</code>로 분리했다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>전체 회차 시험: 원본 209개, 추출 파일 623개, ZIP 약 2.25GiB, 처리 시간 14분 26초(수집·패키징 한 회차 측정).</li>
+<li>2026년 10월 18~20일 GMT가 Blue-X를 거쳐 NOAA GFS-Wave 자료를 받았고, 그 자료가 실선시험 항로계산에 쓰인 것을 확인했다.</li>
+<li>테스트 15개를 추가했고 모두 통과했다. <code>/api/latest-forecast</code>는 <code>include_in_schema=False</code>라서 <code>/docs</code>에는 보이지 않는다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>14분 26초는 한 회차를 수집·패키징한 측정값이다. 평균 처리량이나 SLA가 아니다.</li>
+<li>"SRP 알고리즘을 개발했다"고 쓸 수 없다. SRP 알고리즘은 KRISO, 연계·표출은 GMT 몫이고, 우리는 데이터를 공급했다. 2차 연계에서 데이터를 받아 계산한 것도 GMT다.</li>
+</ul><p>이런 질문에</p><div class="qq">“요구가 다른 소비자를 함께 받는 법”</div><p>원본 위치</p><div class="sr">(2) 3.3, (3) 3번, 기상api (10.05)·(10.20)</div></aside>
+</section>
+<section class="case" id="c-4C" data-k="4" style="--c:var(--k4)">
+<div class="cl"><h3>4-C</h3><small><i></i>역량 4 · 깨지 않는 통합<br>2026년 3~9월</small></div>
+<div class="cm"><p class="hd">SECOM 어댑터와 422 하위 호환 패치</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>기존 Python 기상 API를 다시 만들지 않고, 그 앞에 Java 기반 SECOM 인터페이스(ping/capability/get)를 붙였다. 선박 쪽은 SECOM으로, 기존 이용자는 REST로 같은 데이터를 쓸 수 있게 한 것이다. 이 구조는 2026년 4월 서울 국제기술회의에서 매뉴얼 → API 요청·JSON 응답 → SECOM 연결 → Web-ECDIS 바람·파랑 표출 순서로 시연했다. 9월에 외부 API 명세를 좁힌 뒤 기존 웹맵 요청에서 422 오류가 나는 것을 확인했고, 기존 호출이 깨지지 않도록 호환 패치를 넣었다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>소비자가 두 종류였다. 선박·해사 시스템은 SECOM 방식으로 요청하고, 기존 이용자는 REST로 값을 조회한다. 데이터 생산 로직을 두 벌로 만들면 같은 버그를 두 번 고쳐야 하고, 두 결과가 서로 달라질 수도 있다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>(a) 데이터 생산을 SECOM 기준으로 새로 짠다: 표준에는 맞지만 기존 REST 소비자가 전부 깨진다.</li>
+<li>(b) SECOM 어댑터를 앞에 둔다: 기존 API는 그대로 두고 표준 요청만 번역한다. 이걸 골랐다. 대신 두 인터페이스의 호환성을 같이 관리해야 하고, 실제로 9월의 422가 그렇게 해서 생겼다.</li>
+<li>422는 통합 작업에서 가장 흔히 겪는 실패다. 외부 API 명세를 좁히면(파라미터를 줄이거나 검증을 엄격하게 하면) 기존 호출이 바로 깨진다. 방법은 둘이었다. 기존 호출을 예외 처리로 살리거나, 소비자에게 명세 변경을 알리고 전부 고치게 하거나. 웹맵처럼 우리가 통제할 수 없는 소비자가 있어서 뒤의 방법은 사실상 불가능했고, 앞의 방법으로 호환 패치를 넣었다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 4월 서울 시연에서 SECOM 연결, 데이터 요청, Web-ECDIS의 바람·파랑 표출을 확인했다.</li>
+<li>9월 외부 API 명세를 좁힌 뒤 기존 웹맵 요청에서 422가 나는 것을 확인하고 호환 패치를 마련했다.</li>
+<li>MCP 쪽은 KRISO 테스트 환경 IR에 MRN(<code>urn:mrn:mcp:entity:mcc:kriso:bluemap-weather-test</code>)을 등록하고 인증서를 받았다. 그리고 DLR 서비스 명세 템플릿에 input(<code>/api/latest</code>)과 output(presigned URL manifest)을 작성해 서비스를 등록했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>4월 기록으로 확인되는 건 시연한 호출과 화면까지다. 상용 선박에서 운용했다는 뜻이 아니다.</li>
+<li>SECOM 데이터 암호화를 나중에 구현했는지는 기록으로 확인되지 않는다. "암호화까지 적용했다"고 쓰면 안 된다.</li>
+</ul><p>이런 질문에</p><div class="qq">“하위 호환·레거시 연계”</div><p>원본 위치</p><div class="sr">(2) 4.1·4.2, (3) 4번, (1) 2026년 SECOM·MCP 단락</div></aside>
+</section>
+<section class="case" id="c-4D" data-k="4" style="--c:var(--k4)">
+<div class="cl"><h3>4-D</h3><small><i></i>역량 4 · 깨지 않는 통합<br>2026년 9~10월</small></div>
+<div class="cm"><p class="hd">외부 자격증명 형식이 바뀌어도 검증이 깨지지 않게</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>외부 발급기관이 자격증명 형식을 바꿀 때마다 검증기가 깨졌다. 그래서 형식 차이를 받아 주는 부분과 실제 신뢰를 판단하는 부분을 나눴다. 9월 8·16·17일 발급본에서 키 이름과 규칙 버전이 바뀐 걸 추적해 참조 키 해석을 함수로 분리했다. 10월에 Compliance 자격증명의 유형 이름과 규칙 버전이 또 바뀌었을 때는 알려진 유형·버전 목록을 정책 파일로 빼서 코드 수정 없이 대응했다. 서명, 발급자, 인증서 체인, 해시 연결 같은 필수 검사는 그대로 유지했고, 이미 올라와 있던 실패 세트는 검증기 리비전을 올려 자동으로 다시 검증되게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>9월 16일 검증에서 실패가 1건, 17일에는 4건이 한꺼번에 났다. 세 날짜의 발급본을 나란히 놓고 비교해 보니, 바뀐 건 Compliance 자격증명(LabelCredential) 하나였다. 그 안에서도 <code>compliantCredentials</code> 참조의 유형 키, 해시 키, 규칙 버전만 계속 바뀌고 있었다.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>발급일</th>
+<th>유형 키</th>
+<th>해시 키</th>
+<th>규칙 버전</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09/08</td>
+<td><code>type</code></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>09/16</td>
+<td><code>gx:credentialType</code></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>09/17</td>
+<td><code>gx:credentialType</code></td>
+<td><code>gx:digestSRI</code> → 접두사 없는 <code>digestSRI</code></td>
+<td>CD25.10 → CD3.1.0</td>
+</tr>
+</tbody>
+</table>
+<p>가장 곤란했던 건 <code>engineVersion</code>이 2.12.0 그대로였다는 점이다. 엔진 버전만 봐서는 형식이 바뀐 걸 알 수 없었다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>형식을 받아 주는 부분과 신뢰를 판단하는 부분을 나눴다. 유형 키는 <code>type</code>·<code>gx:credentialType</code>·<code>credentialType</code> 중 무엇이 와도, 해시는 <code>gx:digestSRI</code>·<code>digestSRI</code> 중 무엇이 와도 읽게 했다. 규칙 버전은 문자열이 있는지만 필수로 보고, 모르는 버전이면 '주의'로만 표시했다. 기준 URL도 완전히 같은지 보지 않고 <code>criteria_participant/#PA1.1</code>로 끝나는지만 본다.</li>
+<li>이렇게 하면 검증이 둔해진다. 모르는 규칙 버전을 통과시키니까, 발급기관이 실제로 검증 기준을 바꿔도 그냥 통과될 수 있다. 그래서 해시 값 불일치, PA1.1 기준 없음, labelLevel이 SC가 아님, rulesVersion 필드 없음은 계속 막도록 남겼다. 형식은 넓게 받아 주고, 값은 엄격하게 검사하는 식이다.</li>
+<li>형식이 바뀔 때마다 조건문을 하나씩 덧붙이는 방법은 쓰지 않았다. 9월에 이미 두 번 겪었고, 실제로 10월에 세 번째가 왔다.</li>
+<li>10월 28일 같은 문제가 더 크게 다시 났다. Compliance VC 유형 이름이 <code>gx:LabelCredential</code>에서 <code>gx:ParticipantComplianceCredential</code>로 바뀌고 규칙 버전이 CD4.0.0이 됐다. 포털이 유형 이름을 하나만 인식하게 되어 있어서 "알 수 없는 유형"이 됐고, 발급자·기본 구조·세트 구성 실패가 줄줄이 떴다.</li>
+<li>그래서 세 가지를 했다. 세 이름(<code>gx:LabelCredential</code>, <code>gx:ParticipantComplianceCredential</code>, 상위 유형 <code>gx:ComplianceCredential</code>)을 모두 Compliance 하나로 취급하게 했고, 알려진 규칙 버전에 CD4.0.0을 추가했고, <code>VERIFIER_REVISION</code>을 2에서 3으로 올려 이미 올라온 실패 세트가 다음 접근 때 자동으로 다시 검증되게 했다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>9월에 검증을 완화한 뒤 09/08·09/16·09/17 세 세트가 모두 세트 검사와 포털 SHACL을 통과했고, 기존 테스트 28개도 통과했다.</li>
+<li>10월 수정 후 받은 7개 세트가 모두 통과했다. 막혀야 하는 조합(옛 Compliance VC에 새 VP를 섞거나 VP만 올리는 경우)은 계속 막혔다. 기존 44개와 새 회귀 테스트를 합쳐 49개가 통과했다.</li>
+<li>수정한 곳은 <code>credentials.py</code>(참조 키 해석을 <code>ref_credential_type()</code>, <code>ref_digest()</code>로 분리), <code>verification-policy.json</code>(수용 프로필·알려진 규칙 버전), <code>schemas/loire-demo-v2.ttl</code>, <code>manifest.json</code>, <code>README.md</code>다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>포털 자체 SHACL 일부만 적용한다. 공식 전체 SHACL, 인증서 폐기(CRL/OCSP), GLEIF 실제 등록 상태, 제출자 대표 권한은 검증하지 않는다.</li>
+<li>샌드박스에서는 외부 네트워크가 막혀 있어서 서명·인증서 검사는 돌려 보지 못했고, VM에 배포한 뒤 확인하기로 했다. 이 부분까지 "검증 완료"라고 쓰지 않는다.</li>
+</ul><p>이런 질문에</p><div class="qq">“외부 스펙 변경 대응”</div><p>원본 위치</p><div class="sr">VC 오류 테스트 결과 (1) — 09/16, 분석 결과(세 날짜 비교표), 검증 완화 내용, 10/28. (3) 5번 AI 협업 단락</div></aside>
+</section>
+<section class="case" id="c-5A" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-A</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 4~5월</small></div>
+<div class="cm"><p class="hd">개발팀 변환기를 리눅스 운영 서버에 넣기</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>사내 개발팀이 만든 .NET 변환기를 Windows 인스턴스를 새로 두지 않고 기존 리눅스 운영 서버에서 돌리기로 개발팀과 합의했다. Python에서 subprocess로 변환기를 호출하는 래퍼를 만들어 수집 → 변환 → S3 업로드 → MongoDB 메타데이터 등록 → 타일 조회까지 한 파이프라인으로 연결했다. 두 런타임은 프로세스 경계 하나로만 이어지게 했고, 변환이 실패하면 이번 회차에 올린 산출물을 되돌리는 규칙을 넣었다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>변환기 본체는 개발팀이 만들었다. C++에서 C#으로 바꾸고, 리눅스용으로 배포하고, 메모리 누수를 고친 것도 개발팀이다. 내 쪽 과제는 이걸 운영 파이프라인에 어떻게 넣느냐였다. 운영 서버는 리눅스였고, 변환기는 .NET self-contained linux-x64 CLI로 배포됐다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>(a) Windows 인스턴스 추가: 변환은 쉬워지지만, 서버와 파일 전달 경로가 하나씩 더 생기고 운영 스택이 둘로 갈라진다.</li>
+<li>(b) 언어 바인딩(FFI): .NET과 Python이 한 프로세스에 묶여서, 한쪽에서 예외가 나면 다른 쪽까지 죽는다.</li>
+<li>(c) subprocess로 CLI 호출: 이걸 골랐다. 대신 프로세스끼리 상태를 공유할 수 없어서, 성공 여부를 stdout의 <code>[Success]</code>와 monitor log로 판단해야 한다. 이 약점은 5-D에서 로그를 파싱하는 구조로 한 번 더 이어진다.</li>
+<li>변환 완료 판정은 '전부 성공 아니면 실패'에서 제품별 완료 추적으로 바꿨다. 실패하면 S-111에서 이미 올라간 S3 객체까지 지우도록 롤백도 넣었다. 일부만 성공한 걸 성공으로 보면 반쪽짜리 회차가 소비자에게 나간다.</li>
+<li>타일 묶기와 메타데이터 등록은 래퍼가 맡게 했다. 변환기 코드를 고치지 않고도 운영 규칙을 바꿀 수 있게 하려는 것이다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2026년 5월 19일 1차 연계 완료. 10월 SRP 패키징까지 같은 파이프라인 위에서 돌았다.</li>
+<li>로컬 시험과 인스턴스 시험에서 변환 시간은 S-413 약 20분, S-111 약 8~10분으로 기록됐다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>변환기 본체를 내가 개발했다고 쓰면 안 된다. 내 몫은 통합 방식 합의, Python 래퍼, 파이프라인 연결, 실패 처리 규칙이다.</li>
+<li>성공 판정이 로그 문자열에 기대고 있어서, 변환기 로그 형식이 바뀌면 래퍼가 깨진다. 이 약점은 지금도 남아 있다.</li>
+</ul><p>이런 질문에</p><div class="qq">“타 팀 산출물 통합”</div><p>원본 위치</p><div class="sr">(2) 2.1, 개발팀과 논의 5번(wrapper 역할·실행 흐름), (3) 2번</div></aside>
+</section>
+<section class="case" id="c-5B" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-B</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 5월 11일</small></div>
+<div class="cm"><p class="hd">12.5GB 메모리 원인을 로그로 찾아내기</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>변환기가 운영 인스턴스에서 감당할 수 없을 만큼 메모리를 쓰는 원인을 로그의 메모리 증가 곡선으로 찾아냈다. 출력 파일 크기가 0MB인 시점에 이미 메모리가 최고치(7.3~12.5GB)에 닿는 걸 확인해서, 원인이 타일 분할이 아니라 전구 GRIB2를 한꺼번에 메모리에 올리는 단계라는 걸 보였다. <code>-tile</code> 값을 22°에서 15°로 바꿔도 메모리가 거의 같다는 점이 이를 뒷받침했다. 스트리밍 처리로 바꿨을 때의 예상치와 지금 로직을 유지할 때 필요한 인스턴스 사양을 같이 제시해서, 개발팀이 수정 방향을 정할 수 있게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>개발팀에서 변환기를 받아 로컬에서 먼저 돌려 보고, 지금 운영 중인 인스턴스에서 돌아갈지 판단해야 했다. 로컬 WSL2에서 파일 용량과 메모리 변화를 기록하는 스크립트를 같이 띄워 놓고 세 가지 경우를 시험했다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>코드가 아니라 로그로 원인을 좁혔다. 코드를 고치는 건 개발팀 일이니, 내가 할 수 있는 건 "어디서 메모리가 터지는지"를 정확히 보여주는 것이었다. S-111 로그를 보면 30.5초에 466MB였던 메모리가 55초에 5,676MB까지 오르고 최고 7,313MB에 닿는데, 그때 출력 파일은 0.00MB였다. 쓰기 시작하기 전에 이미 전체 데이터가 메모리에 올라가 있었다는 뜻이다.</li>
+<li><code>-tile</code>이 메모리에 영향이 없다는 걸 확인했다. 22°에서 12,510MB, 15°에서 12,330MB로, 타일 크기를 바꿔도 메모리는 거의 그대로였다. 타일 설정은 출력 단계에만 쓰이고 적재 단계와는 상관없다는 근거다. 이 결과 덕분에 "타일을 줄이면 해결된다"는 잘못된 판단을 피할 수 있었다.</li>
+<li>변수 수와 메모리를 비교했다. S-413(변수 4개) 12.5GB, S-111(변수 2개) 7.3GB로 약 1.71배였다. 변수가 2배일 때 메모리가 1.7배라는 건 "전체를 한 번에 올린다"는 추정과 맞는다.</li>
+<li>해결 방향 두 가지를 비용과 함께 냈다.<ul>
+<li>(a) 스트리밍(청크) 처리로 바꾸면 이론상 110MB, 파싱 오버헤드를 넣어도 300~500MB라 t3.medium(4GB)에서 API·수집·변환을 같이 돌릴 수 있다.</li>
+<li>(b) 지금 로직을 유지하면 t3.2xlarge(32GB)가 필요하고, t3.xlarge(16GB)는 S-413에서 빠듯하다.</li>
+</ul>
+</li>
+<li>어느 쪽으로 갈지는 우리가 아니라 개발팀이 정할 일이라고 분명히 해 두었다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><table class="stack">
+<thead>
+<tr>
+<th>시험</th>
+<th>최대 메모리</th>
+<th>시간</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22° S-413</td>
+<td>12,510MB</td>
+<td>232초</td>
+<td>109번 파일 10MB 초과 오류</td>
+</tr>
+<tr>
+<td>15° S-413</td>
+<td>12,330MB</td>
+<td>264초</td>
+<td>같은 109번</td>
+</tr>
+<tr>
+<td>35° S-111</td>
+<td>7,313MB</td>
+<td>75초</td>
+<td>12번 파일 초과</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>로그 파일 세 개가 원본에 첨부돼 있다.</li>
+<li>이후 경량화를 적용해 1.5GB를 쓴다는 기록이 있고, 다른 기록에는 12GB → 500MB도 있다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>원인은 로그 패턴으로 추정한 것이고, 변환기 코드를 직접 본 건 아니다. "코드를 분석해 고쳤다"고 쓰면 안 된다.</li>
+<li>12GB → 500MB와 1.5GB는 같은 조건에서 다시 잰는지, 운영에 반영됐는지 확인되지 않았다. 개선 폭으로 인용하려면 조건부터 확인해야 한다.</li>
+</ul><p>이런 질문에</p><div class="qq">“원인 분석·기술 설득”</div><p>원본 위치</p><div class="sr">개발팀과 논의 2번(DepthConversion 메모리 분석), 4번, (3) 2번</div></aside>
+</section>
+<section class="case" id="c-5C" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-C</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 4~5월</small></div>
+<div class="cm"><p class="hd">타일 크기를 20°로 정한 근거</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>GFS 예보 스텝이 늘어 자료량이 약 49% 늘었고, 기존 35° 타일 일부가 10MB를 넘게 됐다. 실제 변환 결과와 2025년 과거 자료로 용량을 추정해 타일 크기를 20°까지 줄였고, 시험 자료에서 최대 약 8MB를 확인했다. 파일 상한을 올리려고 개발팀 코드를 고치는 대신 타일 규격을 바꾸는 쪽을 택했고, 그 근거를 수치로 남겼다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>개발팀 요구사항은 타일당 10MB 이하였다. S-111(해류, 변수 2개)은 35° 140×140 격자 66타일로 최대 8.3MB였다. 그런데 S-413(파랑·바람, 변수 4개)을 같은 격자로 만들면 약 16MB가 돼서 상한을 넘는다. 여기에 GFS 스텝이 늘어 자료량도 약 49% 증가했다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>(a) 코드에서 10MB 상한을 올린다: 개발팀 코드를 고쳐야 하고, 올린 만큼 소비자의 다운로드·메모리 부담이 커진다.</li>
+<li>(b) 타일을 줄인다: 이쪽을 골랐다. 설계 문서에는 22.5°(90×90, 128타일, 약 7MB) 안이 있었고, 실제 시험은 22°로 했다. 2025년 과거 자료로 용량을 추정해 보니 22°에서도 S-413 일부 날짜가 10MB를 넘는 경향이 있어서 20°로 더 줄였다.</li>
+<li>타일이 작아지면 파일 수가 늘어나고, 그만큼 S3 객체, MongoDB 문서, 조회 응답 항목도 늘어난다. 남극 쪽 마지막 행은 S-111처럼 위도 포인트를 줄이는 방식을 따랐다.</li>
+<li>태풍·폭풍 시즌처럼 값이 크게 출렁이는 날은 압축이 덜 돼서 파일이 커질 수 있다. 그래서 시험 자료 한 개의 크기(8MB)를 "항상 8MB 이하"로 일반화하지 않도록 기록에 남겼다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>20° 타일 채택, 시험 자료에서 최대 약 8MB.</li>
+<li>22° 시험에서 S-413 109번 파일이 10MB를 넘어 실패했고(10,539,695바이트), S-111 12번 파일도 10MB를 넘었다(12,075,936바이트). 타일을 바꿔도 같은 파일이 같은 크기로 실패했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>설계 문서의 22.5°, 시험의 22°, 채택한 20°가 다 다르다. 말할 때는 "설계안 22.5°, 시험 22°, 최종 20°"로 구분한다. 왜 이렇게 다른지는 원본에 설명이 없다.</li>
+<li>8MB는 시험 자료 한 개의 최댓값이다. 최악의 경우를 보장하는 값이 아니다.</li>
+</ul><p>이런 질문에</p><div class="qq">“규격·기준을 정한 경험”</div><p>원본 위치</p><div class="sr">(3) 2번, 개발팀과 논의 4번(타일 구성 요구사항·용량 비교), 2번(10MB 초과 오류)</div></aside>
+</section>
+<section class="case" id="c-5D" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-D</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 5월 22일</small></div>
+<div class="cm"><p class="hd">타일 번호가 어긋나 지도에 엉뚱하게 붙던 문제</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>해양 데이터라서 변환기는 육지 격자를 건너뛴다. 그런데 그 때문에 파일 이름의 순번이 격자 번호와 어긋나 엉뚱한 bbox가 메타데이터에 저장됐고, 건너뛴 격자 자리는 누락 표시 없이 다음 타일로 채워져 지도에 잘못 붙었다. 변환 로그에서 건너뛴 격자 목록을 뽑아 파일 순번을 격자 번호로 거꾸로 계산해 이름을 바로잡고, 건너뛴 격자에는 누락 메타데이터를 등록하고, 조회 API가 그 자리를 누락 타일로 응답하게 고쳤다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>웹에서 타일을 받아 QGIS에 올리면 좌표가 안 맞았다. 20° 타일이면 가로 18 × 세로 10 = 180개가 나와야 하는데, 육지와 극지에는 만들 필요가 없는 타일이 있었다(31~32 사이 빈 타일 2개, 46~47 사이 2개, 150~151 사이 6개, 맨 아랫줄 전체). 변환기는 이런 격자를 건너뛰고 다음 파일에 순번을 이어서 붙이고 있었다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>원인을 두 개로 나눴다.<ul>
+<li>첫째, S-111 파일 이름의 순번이 격자 idx와 다르다. 전체 격자가 031, [032 건너뜀], [033 건너뜀], 034, 035일 때 생성된 파일 이름은 031, 032(=격자 034), 033(=격자 035)이 된다. 래퍼가 파일 순번을 격자 번호로 알고 틀린 bbox를 MongoDB에 저장했다.</li>
+<li>둘째, 건너뛴 격자에는 메타 문서 자체가 없어서, API가 그 자리를 <code>missing_tiles</code>로 처리하지 못하고 다음 타일로 채워서 돌려줬다.</li>
+</ul>
+</li>
+<li>변환기는 건드리지 않고 래퍼와 API에서 해결했다. 변환 로그의 "Skipping empty S-111 tile 032" 문구로 건너뛴 목록을 뽑고(<code>parse_skipped_grid_idxs</code>), 건너뛴 수를 누적해 파일 순번을 격자 번호로 거꾸로 계산해 이름을 바꿨다(<code>file_seq_to_grid_idx</code>). 건너뛴 격자에는 <code>missing: True</code>, <code>s3: null</code>, <code>size_bytes: 0</code> 메타를 등록했고, API는 <code>doc is None</code> 조건에 <code>doc.get("missing")</code> 검사를 추가해 누락 타일로 응답하게 했다.</li>
+<li>단점은 로그에 기댄다는 것이다. 변환기 로그 문구가 바뀌면 파싱이 깨진다. 대신 개발팀 코드를 건드리지 않고 바로 운영에 반영할 수 있었고, 당시 일정에서는 이게 맞았다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>표출 화면에서 오류가 사라지고 타일이 제자리에 표시되는 것을 확인했다.</li>
+<li>같은 시기 QGIS로 띄워 보다가 S-102 수심 타일의 남북이 뒤집힌 걸 발견해 개발팀에 전달했고, 기상 타일의 위치·번호 오류와 좌표 지정 오류도 추적했다. 수정은 개발팀이 했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>남북 반전은 내가 고친 게 아니다. 발견해서 전달한 데까지가 내 몫이다.</li>
+<li>"변환기 버그를 고쳤다"보다 "변환기 출력의 번호 체계와 메타데이터 등록을 맞췄다"가 정확하다.</li>
+</ul><p>이런 질문에</p><div class="qq">“데이터 품질 문제 추적”</div><p>원본 위치</p><div class="sr">기상api (05.22) 111/413 변환중 좌표지정오류 분석, (3) 2번</div></aside>
+</section>
+<section class="case" id="c-5E" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-E</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 10월</small></div>
+<div class="cm"><p class="hd">모든 클라이언트가 같은 IP로 보이던 문제를 네 군데 고쳐서 해결</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>모니터링에 모든 클라이언트 IP가 Docker 게이트웨이 주소(172.17.0.1)로 찍혀서 스캐너와 정상적인 대량 호출을 구분할 수 없었다. 네 군데를 함께 고쳤다. Nginx가 <code>X-Forwarded-For</code>를 <code>$remote_addr</code>로 덮어쓰게 하고, uvicorn은 <code>FORWARDED_ALLOW_IPS</code>로 그 프록시만 믿게 하고, 컨테이너 포트는 <code>127.0.0.1</code>에만 열고, 이 세 가지를 GitHub Actions 배포 워크플로에 넣어 재배포해도 원래대로 돌아가지 않게 했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>요청 경로는 클라이언트 → Nginx(80/443) → 호스트 8080 → Docker bridge → 컨테이너 8000(uvicorn)이었다. 컨테이너가 보기엔 요청이 항상 Docker 게이트웨이(172.17.0.1)에서 오는 것처럼 보였다.</p>
+<p>Nginx 설정에는 <code>X-Real-IP</code>만 있었는데, uvicorn은 <code>X-Real-IP</code>가 아니라 <code>X-Forwarded-For</code>만 읽는다. 게다가 컨테이너 포트가 <code>0.0.0.0:8080</code>으로 열려 있어서 Nginx를 거치지 않고 직접 들어올 수도 있었다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li><code>$proxy_add_x_forwarded_for</code> 대신 <code>$remote_addr</code>를 썼다. 앞의 것은 클라이언트가 보낸 XFF 뒤에 자기 IP를 덧붙이기 때문에, 클라이언트가 아무 값이나 넣으면 그 값이 그대로 남는다. 이 구조에서는 Nginx가 외부 요청을 직접 받는 첫 프록시라서, 실제 TCP 출발지로 덮어쓰는 게 안전하다. 다만 나중에 Nginx 앞에 CDN이나 로드밸런서가 생기면 CDN IP만 남게 되므로, 그때는 <code>real_ip</code> 모듈(<code>set_real_ip_from</code>, <code>real_ip_header</code>)로 바꿔야 한다.</li>
+<li>신뢰 프록시 지정과 포트 잠금을 같이 했다. <code>FORWARDED_ALLOW_IPS=172.17.0.1</code>만 걸면 uvicorn이 XFF를 믿게 되는데, 8080으로 직접 들어온 요청은 Nginx의 덮어쓰기를 안 거치니 클라이언트가 넣은 XFF가 그대로 앱까지 간다. 프록시를 거치지 않고는 앱에 닿을 수 없어야 XFF를 믿을 수 있다.</li>
+<li>배포 워크플로까지 고쳤다. GitHub Actions가 SSH로 배포할 때마다 컨테이너를 지우고 다시 만들기 때문에, 서버에서 손으로 <code>docker run</code>을 바꿔 봐야 다음 배포 때 원래대로 돌아간다. 그래서 <code>deploy-demo-v0-7.yml</code>에 반영했고, 수동 실행용으로만 남아 있던 구버전 워크플로 4개(v0.4, v0.5, v0.6, <code>deploy.yml</code>)를 지웠다.</li>
+<li>그 밖에 챙긴 것들:<ul>
+<li>백업 파일은 <code>sites-enabled</code> 밖(<code>~/weather-api.nginx.bak</code>)에 두었다. 안에 두면 Nginx가 백업 파일도 설정으로 읽는다.</li>
+<li>robots.txt에는 <code>Disallow: /</code> 한 줄만 두었다. 경로를 하나하나 적으면 오히려 숨기고 싶은 경로를 알려 주게 된다.</li>
+<li>robots.txt는 규칙을 지키는 크롤러만 따르니까, 스캐너는 Nginx에서 444(응답 없이 연결 종료)로 따로 막았다.</li>
+</ul>
+</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>조치 후 모니터링에 실제 클라이언트 IP가 찍히기 시작했다.</li>
+<li>10/01~10/15 접속기록을 분석해서 34.50.13.182가 Blue-X 포털임을 확인했다. 43.201.130.26은 Web-ECDIS 서버로 추정했다(받은 요청을 그대로 넘기는 구조라 스캔 요청까지 함께 넘어옴).</li>
+<li>24시간 기준 에러 680건 중 658건이 스캐너가 없는 경로(<code>/.env</code>, phpMyAdmin 등)를 챔러 본 요청이었다.</li>
+<li>Blue-X User-Agent를 <code>Blue-X/0.9.0</code>으로 통일해 로그에서 바로 구분되게 했다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>43.201.130.26은 추정이다. 확인된 사실처럼 쓰면 안 된다.</li>
+<li>헤더, 앱 설정, 포트, 배포 파이프라인 네 군데가 다 맞아야 성립하는 조치다. 하나만 고쳐서 해결한 것처럼 쓰면 이 사례의 핵심이 빠진다.</li>
+</ul><p>이런 질문에</p><div class="qq">“보안·관측성 개선”</div><p>원본 위치</p><div class="sr">기상api (10.20) weather api 보완, (10.21) X-Forwarded-For 정리, (2) 6장</div></aside>
+</section>
+<section class="case" id="c-5F" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-F</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 4월·10월</small></div>
+<div class="cm"><p class="hd">디스크 100%와 예보 누락을 복구하고, 다시 나지 않게 잠금 공유</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>실선시험 전후로 루트 디스크가 100% 찼다. 원인을 따라가 보니 HDF5 진단 로그가 12GB까지 불어나 있었고, ECMWF 소스 설정에도 오류가 있었다. 둘을 정리한 뒤, 빠진 예보 회차를 다시 받는 백필이 정기 수집과 같은 <code>flock</code> 잠금을 쓰게 만들어 둘이 동시에 돌다 충돌하지 않게 했다. 2차 백필에서 NOAA 20회차가 다 채워진 것을 확인했고, 로그는 자동 순환되게 바꿨다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>2026년 4월 EC2 인스턴스가 종료돼서 서버, 배포, 수집 환경을 복구하고 종료 방지를 설정했다. 4월 26~30일에는 인스턴스를 교체하면서 crontab 재설정을 빠뜨려 실시간 수집이 멈췄다.</p>
+<p>실선시험 전후로는 디스크 부족과 수집 공백이 겹쳤다. 디스크를 비워 수집을 다시 돌려도, 이미 빠진 예보 회차는 돌아오지 않는다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>백필과 정기 수집이 같은 잠금을 쓰게 했다. 빠진 걸 채우는 작업과 정기 수집이 같은 자료를 동시에 건드리면 같은 회차를 두 번 받거나, 쓰다 만 상태로 남을 수 있다. 같은 <code>flock</code>을 쓰면 둘 중 하나만 돈다. 백필이 잠금을 잡고 있는 동안 정기 수집 한 번이 건너뛰어질 수는 있다. 하지만 10분마다 다시 도는 구조라 감수할 만했다.</li>
+<li>로그부터 줄였다. 로그가 12GB까지 불어나 디스크를 채운 게 원인 중 하나라서, 필터와 자동 순환을 같이 걸었다. 진단 로그를 아예 끄면 나중에 원인을 추적할 수 없게 된다.</li>
+<li>설정 오류와 데이터 공백은 따로 처리했다. ECMWF 소스 설정 오류로 빠진 스텝을 다시 받았고, 2차 백필 기록에서 NOAA 20회차가 다 채워진 것을 확인했다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>2차 백필에서 NOAA 20회차 완결.</li>
+<li>EC2 종료 사고 후 배포·예약 수집을 복구하고 종료 방지를 설정했다.</li>
+<li>같은 시기 조치로 수집 파일 수 약 57% 감소, 기존 자료 약 596GB 정리(<a class="cx" href="#c-3B">3-B</a>).</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>EC2가 왜 종료됐는지는 기록에 원인이 없다. "원인을 찾아 막았다"가 아니라 "복구하고 재발 방지 설정을 걸었다"로 쓴다.</li>
+<li>백필 때문에 정기 수집이 건너뛰어질 수 있는 건 운영상 남아 있는 트레이드오프다.</li>
+</ul><p>이런 질문에</p><div class="qq">“운영 장애 대응”</div><p>원본 위치</p><div class="sr">(3) 7번, (2) 6장 운영 장애 표, (1) 2026년 4월</div></aside>
+</section>
+<section class="case" id="c-5G" data-k="5" style="--c:var(--k5)">
+<div class="cl"><h3>5-G</h3><small><i></i>역량 5 · 끝까지 추적해 구조로 막기<br>2026년 5~6월</small></div>
+<div class="cm"><p class="hd">조위를 직접 계산하고 기준 자료로 검증</p>
+<div class="p-sum"><p class="lab">한 문단 요약 <button class="copy" type="button">복사</button></p><blockquote><p>파트너가 요청한 조위는 기존 바람·파랑 변수로는 만들 수 없었고, 쓸 만한 외부 원천도 없었다. 그래서 EOT20 조석 모델로 3시간 간격 예측 조위를 직접 계산해 제공했다. NOAA CO-OPS 기준 자료와 비교하다가 시간 기준 오류를 찾아 고쳤고, 그 비교시험에서 RMSE가 1.007m에서 0.170m로 줄었다. API에서는 <code>dataset_code=computed</code>로 표시해 수집한 원본 값과 구분했다.</p></blockquote></div>
+<div class="p-sit"><p class="lab">어떤 상황이었나</p><p>2026년 4월 회의에서 튀르키예 측이 조위 데이터를 요청했다. 조위는 바람·파랑처럼 원천 예보 파일을 받아 오는 값이 아니라 천문 계산으로 나오는 값이다. 여러 조석 자료원을 비교해 봤지만 맞는 외부 원천을 찾지 못했다. 조석은 공식이 있어서 1년치를 미리 한꺼번에 만들어 둘 수 있다는 점도 직접 계산하기로 한 이유였다.</p></div>
+<div class="p-dec"><p class="lab">어떻게 판단했나</p><ul>
+<li>(a) 외부 조위 원천 연계: 맞는 원천이 없었다.</li>
+<li>(b) EOT20으로 직접 계산: 이쪽을 골랐다. 2026년 5~12월분을 3시간 간격으로 만들어 S3에 올리고, 날짜·시각 기준 디렉토리 구조로 메타데이터를 만들어 조회할 수 있게 했다. API에서는 <code>dataset_code=computed</code>로 구분해, 수집한 원본 값과 우리가 계산한 값이 섞이지 않게 했다.</li>
+<li>계산값을 제공하는 순간 "이 값이 맞느냐"에 대한 답을 우리가 해야 한다. 그래서 NOAA CO-OPS 기준 자료와 비교했고, 파트너가 다른 원천을 쓰고 있으면 통합을 검토하겠다고 안내했다.</li>
+<li>값의 의미를 문서에 분명히 적었다. 조위 높이(tidal elevation)는 평균해수면 기준 미터이고, 예를 들어 -0.17m는 평균해수면보다 17cm 낮다는 뜻이라고 써 두었다. 이걸 안 적으면 소비자가 부호를 반대로 읽을 수 있다.</li>
+</ul></div>
+<div class="p-fact"><p class="lab">확인된 것</p><ul>
+<li>시간 기준 오류를 고친 뒤 해당 비교시험의 RMSE가 1.007m에서 0.170m로 줄었다.</li>
+<li>2026년 6월 16일 튀르키예 컨소시엄에 조위 추가를 공지하고, <code>/api/latest</code> 응답에 조위가 함께 들어가도록 바꿨다.</li>
+</ul></div></div>
+<aside class="p-care"><p>쓸 때 조심할 점</p><ul>
+<li>RMSE는 특정 비교시험의 값이고, 비교 지점·기간·표본 수가 원본에 없다. "조위 예측 정확도 0.17m"로 일반화하면 안 된다.</li>
+<li>파트너가 기상 API를 실제로 쓰는 건 반복 호출과 후속 연락으로 확인했지만, 조위 변수를 현지에서 쓰는지는 따로 확인하지 못했다. "튀르키예가 조위를 사용 중"이라고 쓰면 과하다.</li>
+</ul><p>이런 질문에</p><div class="qq">“데이터 품질 검증”</div><p>원본 위치</p><div class="sr">(3) 6번, 기상api (05.20) tide 데이터 조사 및 제공, (2) 1.4</div></aside>
+</section>
+<p class="empty hide" id="none">조건에 맞는 사례 없음</p>
+</div>
+<div class="in">
+<section class="xsec" id="xa"><h2>A. 수치 읽는 기준</h2><p>숫자는 조건과 같이 있어야 의미가 있다. 아래 표 오른쪽 칸의 범위를 벗어나서 인용하면 과장이 된다.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>무엇을 재나</th>
+<th>기록값</th>
+<th>이 범위에서만 쓴다</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOAA 수집 파일 수</td>
+<td>약 57% 감소</td>
+<td>스텝 간격 재설계 기준. 노션에는 사전 추정치로 기록됨</td>
+</tr>
+<tr>
+<td>기존 NOAA 데이터 정리</td>
+<td>약 596GB</td>
+<td>S3·MongoDB dry-run 후 삭제한 양. 절감한 비용이 아님</td>
+</tr>
+<tr>
+<td>조위 RMSE</td>
+<td>1.007m → 0.170m</td>
+<td>NOAA CO-OPS와 비교, 시간 기준 오류 수정 전후의 당시 비교시험. 지점·기간 조건 없음</td>
+</tr>
+<tr>
+<td>자격증명 검증 시간</td>
+<td>4.410초 → 1.839초</td>
+<td>2026.10.1 같은 자격증명으로 한 로컬 비교시험, 병렬 조회, 약 58% 단축. 운영 API 평균 응답이 아님</td>
+</tr>
+<tr>
+<td>Blue-X 후속 시험</td>
+<td>약 1.87초 → 1.02초</td>
+<td>별도 기록. 앞 시험과 실행 조건이 같은지 모름. 이어진 개선으로 묶지 않음</td>
+</tr>
+<tr>
+<td>DB 데이터 조회</td>
+<td>목표 5초 → 2.5초, 측정값 3.4초·0.4초</td>
+<td>앞은 연차별 목표. 두 측정값은 요청·환경·반복 조건을 모르므로 개선율이나 공인시험 결과로 바꾸지 않음</td>
+</tr>
+<tr>
+<td>타일 파일 크기</td>
+<td>최대 약 8MB</td>
+<td>20° 타일 시험 산출물 한 개의 크기. 최악의 경우 보장 아님</td>
+</tr>
+<tr>
+<td>변환기 메모리</td>
+<td>최대 7~12GB</td>
+<td>변환 과정 전체의 메모리 사용량. 경량화 후 1.5GB, 별도 12GB→500MB 기록은 같은 조건 재측정·운영 반영 미확인</td>
+</tr>
+<tr>
+<td>SRP 회차 처리</td>
+<td>원본 209개, 추출 623개, ZIP 약 2.25GiB, 14분 26초</td>
+<td>수집·패키징 한 회차 측정값. 평균 처리량·SLA 아님</td>
+</tr>
+<tr>
+<td>기존 NOAA 수집 단위</td>
+<td>7변수 × 209스텝 = 1,463파일</td>
+<td>SRP용은 회차 원본 209개를 ZIP 하나로</td>
+</tr>
+<tr>
+<td>manifest 다운로드 링크</td>
+<td>presigned URL 1시간 만료</td>
+<td><code>/api/latest</code> 응답의 링크 조건</td>
+</tr>
+<tr>
+<td>24시간 에러</td>
+<td>680건 중 658건</td>
+<td>2026년 10월 모니터링 기준, 스캐너의 없는 경로 요청</td>
+</tr>
+<tr>
+<td>실사용 규모</td>
+<td>연구자 1~2명 수준</td>
+<td>테스트 운영 단계. 대규모 트래픽 아님</td>
+</tr>
+</tbody>
+</table></section>
+<section class="xsec two" id="xb"><div><h2>B. 확인된 것 (운영·실증에서 확인)</h2><ul>
+<li>Blue-X를 거친 GMT SRP 2차 연계 완료(2026.10.18~20), 그 자료가 실선시험 항로계산에 쓰임.</li>
+<li>Weather API ↔ Blue-X ↔ Web-ECDIS로 수집 → S-100 변환 → API 제공 → VC 검증 → 계약·중계 → 전자해도 표시 한 사이클(2026.10).</li>
+<li>튀르키예 파트너 시스템의 주기적 API 호출(모니터링으로 확인, 후속 연락·회고로 실사용 확인).</li>
+<li>2026년 4월 서울 국제기술회의의 SECOM·Web-ECDIS 시연(매뉴얼 → API → SECOM → 표출).</li>
+<li>S3 Glacier로 옮긴 뒤 과거 데이터 조회 정상 동작.</li>
+<li>non-production 자격증명 발급(2026.9).</li>
+<li>2026.5.19 변환기 1차 연계, 2026.5.20 경량 SECOM 연계, 2026.9.25 Web-ECDIS까지 1차 연계.</li>
+<li>2차 백필에서 NOAA 20회차 완결.</li>
+<li>실제 클라이언트 IP 기록 시작, 스캐너 트래픽 구분.</li>
+<li>자격증명 형식 변경 후 7개 세트 모두 통과, 테스트 49개 통과(9월 완화 때는 3세트·28개).</li>
+</ul></div><div id="xc"><h2>C. 확인 안 된 것·한계 (인용 금지 또는 조건을 붙여서만 인용)</h2><ul>
+<li>GMT 등록 실패 건의 최종 재검증 결과.</li>
+<li>SECOM 데이터 암호화 구현 여부.</li>
+<li>MQTT 수집 완료 알림 — 설계안 단계, 구현 안 함.</li>
+<li>Blue-X 2차 방향(Weather API 토큰 검증 미들웨어) — 방향만 기록.</li>
+<li>선택 이유가 기록에 없는 것: S3 + MongoDB 저장소 분리, MongoDB Atlas 채택, S-102 URL 목록 반환 방식, 수에즈 운하 수심 보정 방법.</li>
+<li>변환기 경량화 12GB→500MB·1.5GB를 같은 조건에서 다시 재는지, 운영에 반영됐는지.</li>
+<li>타일 규격 22.5°(설계안)·22°(시험)·20°(채택)가 왜 다른지에 대한 설명.</li>
+<li>경량 SECOM은 시험·시연용. 정식 연계는 당시 연말 예정이었음.</li>
+<li>조위 변수를 현지에서 쓰는지(기상 API 실사용만 확인).</li>
+<li>공식 전체 SHACL, 인증서 폐기(CRL/OCSP), GLEIF 실제 등록 상태, 제출자 대표 권한 — PoC 검증 범위 밖.</li>
+<li>EC2 인스턴스 종료 원인.</li>
+<li>3차년도 연구목표 변경안과 성과지표 검증시기 조정안의 최종 승인 여부.</li>
+</ul></div></section>
+<section class="xsec" id="xd"><h2>D. 원본 페이지 지도</h2><table class="stack">
+<thead>
+<tr>
+<th>페이지</th>
+<th>ID</th>
+<th>무엇이 들어 있나</th>
+<th>주로 볼 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1)</td>
+<td>42907b7e-a739-802a-964c-fa4ccc42e66e</td>
+<td>2024.10~2026.12 연대기. 회의·발표·특허·행정까지 시간순</td>
+<td>2025년 6~7월, 8~12월, 2026년 인프라·EDC 단락</td>
+</tr>
+<tr>
+<td>(2)</td>
+<td>42907b7e-a739-8071-8b12-e1a68c3d151f</td>
+<td>구조·판단 중심. 경계 지도, 수집·변환·제공·표준·신뢰 경계, 운영 장애 표</td>
+<td>0장, 1.1~1.4, 2.1, 3.2~3.3, 4.1~4.3, 5.1~5.3, 6~8장</td>
+</tr>
+<tr>
+<td>(3)</td>
+<td>42a07b7e-a739-80f9-bd67-c1dbde3a20aa</td>
+<td>서술형 이력. 이력서 문장을 만들 때 말투 참고</td>
+<td>2~7번, 성능 수치를 읽는 기준 표</td>
+</tr>
+<tr>
+<td>기상api</td>
+<td>42907b7e-a739-80f2-9970-ce7f4e4c3233</td>
+<td>실제 작업 로그. HTTPS, manifest 스키마, 좌표 오류 분석, IP 복원, XFF 정리</td>
+<td>06.15, 06.16, 05.22, 10.05, 10.20, 10.21</td>
+</tr>
+<tr>
+<td>개발팀과 논의</td>
+<td>42907b7e-a739-80be-acd0-f35923f6d728</td>
+<td>변환기 시험·메모리 분석·타일 규격·파이프라인 실행 흐름</td>
+<td>2번, 3번, 4번, 5번</td>
+</tr>
+<tr>
+<td>blue-x 설계이력</td>
+<td>42907b7e-a739-805c-92b6-cba61612315d</td>
+<td>커넥터 설계·일정·회의록·VC 발급 절차</td>
+<td>1~3번, 09.11, 09.25, 10.01</td>
+</tr>
+<tr>
+<td>VC 오류 테스트 결과 (1)</td>
+<td>42907b7e-a739-80e5-ab55-f5b80be3cdd7</td>
+<td>자격증명 형식 변화 추적과 검증 완화·유형 변경 대응</td>
+<td>09/16, 분석 결과, 검증 완화 내용, 10/28</td>
+</tr>
+</tbody>
+</table></section>
+<section class="xsec" id="xe"><h2>E. 어디에 무엇을 쓸까</h2><p><strong>자소서</strong> '한 문단 요약'에 '확인된 것'의 수치를 하나만 붙인다. 두 개 이상 붙이면 문항이 묻지 않은 걸 설명하게 된다.</p>
+<p><strong>포폴 1페이지</strong> 0-1 경계 지도 하나 + <a class="cx" href="#c-1A">1-A</a> + <a class="cx" href="#c-4A">4-A</a> 또는 <a class="cx" href="#c-4B">4-B</a>. 그림은 지도 하나면 충분하고, 나머지는 표로 정리한다.</p>
+<p><strong>면접 답변 순서</strong> 문제(수치로) → 판단(다른 선택지와 포기한 것) → 검증(무엇으로 확인했나). 포기한 것을 먼저 말하면 듣는 사람이 더 믿는다.</p>
+<blockquote>
+<p>예: "20°로 줄이면서 파일 수는 늘었습니다. 그래도 10MB 상한을 코드로 넘기는 것보다 규격을 바꾸는 게 소비자에게 덜 위험하다고 봤습니다. 시험 자료에서 최대 8MB로 확인했습니다."</p>
+</blockquote>
+<p><strong>문항별로 꺼낼 사례</strong></p>
+<table class="stack">
+<thead>
+<tr>
+<th>문항</th>
+<th>사례</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>비용·효율</td>
+<td><a class="cx" href="#c-3A">3-A</a>, <a class="cx" href="#c-3B">3-B</a>, <a class="cx" href="#c-3D">3-D</a></td>
+</tr>
+<tr>
+<td>장애·운영</td>
+<td><a class="cx" href="#c-5E">5-E</a>, <a class="cx" href="#c-5F">5-F</a>, <a class="cx" href="#c-5D">5-D</a></td>
+</tr>
+<tr>
+<td>협업·설득</td>
+<td><a class="cx" href="#c-5B">5-B</a>(개발팀을 로그로 설득), <a class="cx" href="#c-4B">4-B</a>(GMT 일정에 맞춘 범위 조정)</td>
+</tr>
+<tr>
+<td>표준·기술 이해</td>
+<td><a class="cx" href="#c-2A">2-A</a>, <a class="cx" href="#c-4C">4-C</a></td>
+</tr>
+<tr>
+<td>요구사항 정의</td>
+<td><a class="cx" href="#c-2A">2-A</a>, <a class="cx" href="#c-2B">2-B</a>, <a class="cx" href="#c-4A">4-A</a></td>
+</tr>
+<tr>
+<td>보안·신뢰</td>
+<td><a class="cx" href="#c-5E">5-E</a>, <a class="cx" href="#c-2C">2-C</a>, <a class="cx" href="#c-4D">4-D</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>수치를 말할 때 붙일 조건</strong></p>
+<ul>
+<li>"4.410초→1.839초(같은 자격증명, 로컬 비교시험)"</li>
+<li>"약 57%(사전 추정)"</li>
+<li>"RMSE 1.007m→0.170m(당시 비교시험)"</li>
+<li>"최대 약 8MB(20° 시험 산출물 한 개)"</li>
+</ul>
+<p><strong>쓰면 안 되는 표현</strong></p>
+<table class="stack">
+<thead>
+<tr>
+<th>쓰면 안 되는 표현</th>
+<th>대신</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MQTT 알림을 "구축했다"</td>
+<td>설계 검토</td>
+</tr>
+<tr>
+<td>경량 SECOM을 "정식 연계"</td>
+<td>시험·시연용 연계</td>
+</tr>
+<tr>
+<td>non-production을 "Gaia-X 인증 획득"</td>
+<td>non-production PoC</td>
+</tr>
+<tr>
+<td>22.5° 설계안을 "채택 규격"</td>
+<td>최종 채택은 20°</td>
+</tr>
+<tr>
+<td>GMT 등록 실패를 "해결했다"</td>
+<td>원인을 분석해 안내했다</td>
+</tr>
+<tr>
+<td>조위를 "튀르키예가 사용 중"</td>
+<td>기상 API 실사용 확인</td>
+</tr>
+<tr>
+<td>특허로 "성능 입증"</td>
+<td>구조를 특허로 보호</td>
+</tr>
+</tbody>
+</table></section>
+</div></main>
+
+<script>
+{
+const MAP=[{"c": "1-A", "k": "1", "y": 2025, "m": 7, "t": "첫 구조"}, {"c": "1-C", "k": "1", "y": 2025, "m": 10, "t": "특허"}, {"c": "1-B", "k": "1", "y": 2025, "m": 11, "t": "저장소 분리"}, {"c": "2-A", "k": "2", "y": 2025, "m": 12, "t": "Gaia-X 재정의"}, {"c": "3-A", "k": "3", "y": 2026, "m": 1, "t": "Airflow 기각"}, {"c": "3-B", "k": "3", "y": 2026, "m": 3, "t": "수집 간격"}, {"c": "4-C", "k": "4", "y": 2026, "m": 4, "t": "SECOM 어댑터"}, {"c": "5-C", "k": "5", "y": 2026, "m": 4, "t": "타일 20°"}, {"c": "5-B", "k": "5", "y": 2026, "m": 5, "t": "메모리 원인"}, {"c": "5-A", "k": "5", "y": 2026, "m": 5, "t": "변환기 통합"}, {"c": "3-D", "k": "3", "y": 2026, "m": 5, "t": "서버 분리"}, {"c": "5-D", "k": "5", "y": 2026, "m": 5, "t": "타일 번호"}, {"c": "5-G", "k": "5", "y": 2026, "m": 6, "t": "조위 계산"}, {"c": "4-A", "k": "4", "y": 2026, "m": 6, "t": "/api/latest"}, {"c": "3-C", "k": "3", "y": 2026, "m": 6, "t": "MQTT안"}, {"c": "2-B", "k": "2", "y": 2026, "m": 8, "t": "2단계 전략"}, {"c": "2-C", "k": "2", "y": 2026, "m": 9, "t": "Blue-X 경계"}, {"c": "2-D", "k": "2", "y": 2026, "m": 10, "t": "검증 1.839초"}, {"c": "5-F", "k": "5", "y": 2026, "m": 10, "t": "디스크·백필"}, {"c": "4-B", "k": "4", "y": 2026, "m": 10, "t": "SRP 라우팅"}, {"c": "5-E", "k": "5", "y": 2026, "m": 10, "t": "IP 복원"}, {"c": "4-D", "k": "4", "y": 2026, "m": 10, "t": "VC 형식 대응"}, {"c": "2-E", "k": "2", "y": 2026, "m": 11, "t": "실패 분석"}], COMPS=[{"k": "1", "t": "경계·데이터 흐름 설계"}, {"k": "2", "t": "표준 재정의·신뢰 경계"}, {"k": "3", "t": "과한 기술 덜어내기"}, {"k": "4", "t": "깨지 않는 통합"}, {"k": "5", "t": "끝까지 추적해 구조로 막기"}];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sel='',q='',view='all';
+
+// 노선도
+const svg=$('map'),box=$('mapbox');
+const draw=()=>{const W=box.clientWidth,H=box.clientHeight,pl=180,pr=40,pt=74,n=MAP.length,cw=(W-pl-pr)/n,rh=(H-pt-16)/COMPS.length;
+const x=i=>pl+cw*(i+.5);let o='',py=0,pm=0;
+MAP.forEach((s,i)=>{if(s.m!==pm||s.y!==py){const gx=pl+cw*i;
+o+=`<line x1="${gx}" x2="${gx}" y1="${pt-30}" y2="${H-8}" style="stroke:var(--rule)"/>`;
+if(s.y!==py)o+=`<text x="${gx+4}" y="20" style="fill:var(--ink);font-size:13px;font-weight:800">${s.y}</text>`;
+o+=`<text x="${gx+4}" y="${pt-38}" style="fill:var(--mute);font-size:13px;font-weight:600">${s.m}월</text>`;py=s.y;pm=s.m}});
+COMPS.forEach((c,r)=>{const y=pt+rh*(r+.5),col=`var(--k${c.k})`,st=MAP.map((s,i)=>[s,i]).filter(([s])=>s.k===c.k);
+o+=`<text x="12" y="${y-4}" style="fill:var(--ink);font-size:14px;font-weight:800">역량 ${c.k}</text><text x="12" y="${y+14}" style="fill:var(--mute);font-size:12px">${esc(c.t)}</text>`;
+o+=`<line x1="${x(st[0][1])}" x2="${x(st.at(-1)[1])}" y1="${y}" y2="${y}" style="stroke:${col};stroke-width:7;stroke-linecap:round"/>`;
+st.forEach(([s,i],j)=>{const sx=x(i),up=j%2==0,id='c-'+s.c.replace('-','');
+o+=`<a href="#${id}" aria-label="${s.c} ${esc(s.t)}"><circle cx="${sx}" cy="${y}" r="8" style="fill:var(--bg);stroke:${col};stroke-width:3.5"/>`+
+(up?`<text x="${sx}" y="${y-30}" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:800">${s.c}</text><text x="${sx}" y="${y-15}" text-anchor="middle" style="fill:var(--mute);font-size:11.5px">${esc(s.t)}</text>`
+:`<text x="${sx}" y="${y+26}" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:800">${s.c}</text><text x="${sx}" y="${y+41}" text-anchor="middle" style="fill:var(--mute);font-size:11.5px">${esc(s.t)}</text>`)+`</a>`})});
+svg.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(box);
+
+// 필터·보기
+$('chips').innerHTML=`<button class="chip" data-k="" aria-pressed="true">전체 역량</button>`+COMPS.map(c=>`<button class="chip" data-k="${c.k}" aria-pressed="false"><span class="sw" style="background:var(--k${c.k})"></span>${c.k}. ${esc(c.t)}</button>`).join('');
+$('views').innerHTML=[['all','전체'],['cv','자소서용: 요약 + 조심할 점'],['iv','면접용: 판단 + 확인된 것']].map(([v,t])=>`<button class="chip sm" data-v="${v}" aria-pressed="${v==='all'}">${t}</button>`).join('');
+
+const cases=[...document.querySelectorAll('.case')];
+const unmark=r=>{r.querySelectorAll('mark').forEach(m=>m.replaceWith(m.textContent));r.normalize()};
+const markIn=(r,t)=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),ns=[],tl=t.toLowerCase();
+while(w.nextNode())if(!w.currentNode.parentElement.closest('button'))ns.push(w.currentNode);
+for(const nd of ns){const s=nd.nodeValue,sl=s.toLowerCase();let i=sl.indexOf(tl);if(i<0)continue;const f=document.createDocumentFragment();let p=0;
+while(i>=0){f.append(s.slice(p,i));const m=document.createElement('mark');m.textContent=s.slice(i,i+t.length);f.append(m);p=i+t.length;i=sl.indexOf(tl,p)}
+f.append(s.slice(p));nd.replaceWith(f)}};
+
+const render=()=>{let n=0;const main=$('cases');main.className='in v-'+view;
+for(const c of cases){unmark(c);const ok=(!sel||c.dataset.k===sel)&&(!q||c.textContent.toLowerCase().includes(q.toLowerCase()));
+c.classList.toggle('hide',!ok);if(ok){n++;if(q)markIn(c,q)}
+const a=document.querySelector(`.mnav a[href="#${c.id}"]`);if(a)a.classList.toggle('off',!ok)}
+$('none').classList.toggle('hide',n>0);$('cnt').textContent=`사례 ${n}건`};
+
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;sel=b.dataset.k;for(const c of $('chips').children)c.setAttribute('aria-pressed',String(c===b));render()});
+$('views').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;view=b.dataset.v;for(const c of $('views').children)c.setAttribute('aria-pressed',String(c===b));render()});
+$('q').addEventListener('input',e=>{q=e.target.value.trim();render()});
+document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const t=b.closest('.p-sum').querySelector('blockquote').textContent.trim();
+try{await navigator.clipboard.writeText(t);b.textContent='복사됨'}catch(err){const r=document.createRange();r.selectNodeContents(b.closest('.p-sum').querySelector('blockquote'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='선택됨 · Ctrl+C'}
+setTimeout(()=>{b.textContent='복사'},1800)});
+render();
+}
+</script>
+</body>
+</html>
